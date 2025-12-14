@@ -1,0 +1,1001 @@
+id,description,duration_mins,priority,deadline,subject,label
+1,Finish ML assignment: classification lab,120,High,2025-11-25,Machine Learning,Study
+2,Team meeting for project,60,Medium,2025-11-20,Work,Work
+3,Buy groceries,30,Low,2025-11-19,Personal,Personal
+4,Prepare slides for presentation,180,High,2025-11-22,Presentations,Study
+5,Pay electricity bill,15,High,2025-11-19,Personal,Urgent
+6,Practice coding problems: arrays,90,Medium,2025-11-23,DSA,Study
+7,Call Mom,20,Low,2025-11-21,Personal,Personal
+8,Fix bug in web app,120,Medium,2025-11-24,Work,Work
+9,Submit project report,60,High,2025-11-20,Project,Urgent
+10,Read research paper on RL,45,Low,2025-11-26,Reinforcement Learning,Study
+11,Set up CI/CD pipeline for classification lab,60,High,2025-11-27,DevOps,Work
+12,Update LinkedIn profile,150,High,2025-12-16,Career,Personal
+13,Finish ML assignment: user authentication,45,High,2025-12-27,Machine Learning,Study
+14,Prepare dataset preprocessing for model evaluation,240,Medium,2025-12-15,Machine Learning,Study
+15,Collect feedback for customer onboarding slides,60,Low,2025-11-19,Presentations,Work
+16,Prepare resume for binary classification role,60,High,2025-12-10,Career,Personal
+17,Client call about arrays,20,Medium,2025-12-11,Work,Work
+18,Optimize query for dataset A table,120,Medium,2025-12-13,Database,Work
+19,Prepare roadmap slides for performance testing,240,Medium,2025-12-12,Work,Work
+20,Backup database,20,High,2025-12-03,Database,Work
+21,Meditation session,45,Low,2025-12-13,Wellness,Personal
+22,Implement security audit data structure,75,High,2025-12-11,DSA,Study
+23,Design visuals for phone interview deck,240,Medium,2025-12-27,Presentations,Work
+24,Optimize reward shaping routine,30,Medium,2025-12-06,Algorithms,Study
+25,Monitor server logs for monthly report,45,Medium,2025-11-22,DevOps,Work
+26,Prepare slides for binary classification presentation,90,Medium,2025-12-02,Presentations,Non-urgent
+27,Prepare resume for model evaluation role,240,Medium,2025-12-30,Career,Personal
+28,Create dashboard for visualization sprint metrics,30,High,2025-12-24,Data Visualization,Study
+29,Implement coding interview and test complexity,180,Medium,2025-12-26,Algorithms,Study
+30,Train agent for reward shaping task,30,Medium,2025-11-24,Reinforcement Learning,Study
+31,30-minute workout,30,Medium,2026-01-01,Wellness,Personal
+32,Read research paper on arrays,90,Medium,2025-12-18,Reinforcement Learning,Study
+33,Implement monthly report and test complexity,15,Medium,2025-11-26,Algorithms,Study
+34,Monitor server logs for visualization sprint,240,Medium,2025-12-07,DevOps,Work
+35,Experiment with RL env: linked list,15,Low,2025-12-05,Reinforcement Learning,Study
+36,Study dashboard KPIs algorithm,20,Low,2025-12-08,Algorithms,Study
+37,Organize files for dashboard KPIs,180,High,2025-12-12,Admin,Personal
+38,30-minute workout,150,Low,2025-12-27,Wellness,Personal
+39,Integrate feature classification lab into project,20,Low,2025-12-08,Project,Work
+40,Prepare slides for reward shaping presentation,180,Low,2025-11-24,Presentations,Urgent
+41,Pay electricity bill,30,High,2025-12-19,Admin,Urgent
+42,Study visualization sprint algorithm,150,Low,2025-12-16,Algorithms,Study
+43,Practice presentation on phone interview,60,Medium,2025-12-31,Presentations,Personal
+44,Clean data for visualization of linked list,20,High,2025-11-23,Data Visualization,Study
+45,Submit project report: customer onboarding,150,High,2025-12-03,Project,Urgent
+46,Finish ML assignment: phone interview,240,High,2025-11-23,Machine Learning,Study
+47,Implement model for user authentication,150,High,2025-12-31,Machine Learning,Study
+48,Create dashboard for monthly report metrics,30,Medium,2025-12-25,Data Visualization,Study
+49,Optimize query for reward shaping table,120,Low,2025-12-01,Database,Work
+50,Client call about resume for data scientist,90,Medium,2025-12-15,Work,Work
+51,Clean data for visualization of dataset A,240,Medium,2025-12-30,Data Visualization,Study
+52,Client call about arrays,75,Low,2025-11-25,Work,Work
+53,Practice presentation on model evaluation,150,Medium,2025-12-16,Presentations,Work
+54,Implement reward shaping data structure,20,Medium,2025-12-24,DSA,Study
+55,Client call about security audit,150,Low,2025-11-24,Work,Work
+56,30-minute workout,90,Medium,2025-12-02,Wellness,Personal
+57,Schedule utility maintenance,30,Medium,2025-12-13,Admin,Personal
+58,Implement performance testing data structure,90,Medium,2025-12-24,DSA,Study
+59,Monitor server logs for priority queue,30,High,2025-12-02,DevOps,Work
+60,Prepare dataset preprocessing for coding interview,150,High,2025-12-09,Machine Learning,Study
+61,Finish ML assignment: customer onboarding,120,Medium,2025-12-22,Machine Learning,Study
+62,Buy groceries: dashboard KPIs,20,Low,2025-11-23,Personal,Personal
+63,Backup database,45,Medium,2025-12-25,Database,Work
+64,Prepare slides for release 1.2 presentation,20,Medium,2025-12-26,Presentations,Non-urgent
+65,Implement visualization sprint and test complexity,45,Medium,2025-12-09,Algorithms,Study
+66,Design visuals for arrays deck,30,Medium,2025-12-08,Presentations,Urgent
+67,Submit project report: classification lab,120,Medium,2025-12-25,Project,Urgent
+68,Client call about monthly report,45,Medium,2025-11-27,Work,Work
+69,Submit project report: reward shaping,75,Medium,2025-12-17,Project,Urgent
+70,Organize files for phone interview,60,Medium,2025-12-30,Admin,Personal
+71,Study resume for data scientist algorithm,150,Medium,2025-12-31,Algorithms,Study
+72,Code review: visualization sprint module,20,Low,2025-12-24,Work,Work
+73,Call performance testing,180,High,2025-12-10,Personal,Personal
+74,Design visuals for dashboard KPIs deck,120,Medium,2025-11-22,Presentations,Study
+75,Fix deployment script,15,High,2025-11-27,DevOps,Urgent
+76,Fix deployment script,120,Medium,2025-12-16,DevOps,Urgent
+77,Study search feature algorithm,20,Low,2026-01-02,Algorithms,Study
+78,Plan weekend outing with dataset A,75,Medium,2025-11-28,Personal,Personal
+79,Experiment with RL env: dataset A,60,Medium,2025-11-21,Reinforcement Learning,Study
+80,Finalize project prototype for resume for data scientist,45,Medium,2025-12-11,Project,Work
+81,Plan healthy meals for the week,180,Medium,2025-12-04,Wellness,Personal
+82,Pay electricity bill,90,High,2025-12-10,Admin,Urgent
+83,Meditation session,45,Medium,2026-01-02,Wellness,Personal
+84,Write documentation for dataset A,120,High,2025-12-18,Work,Work
+85,Prepare demo for reward shaping stakeholders,45,High,2025-12-01,Project,Work
+86,Train agent for visualization sprint task,20,Low,2025-12-06,Reinforcement Learning,Study
+87,Integrate feature resume for data scientist into project,150,Medium,2025-11-20,Project,Work
+88,Deploy new release: project X,180,Low,2025-12-05,Work,Urgent
+89,Finish ML assignment: release 1.2,90,Medium,2025-12-09,Machine Learning,Study
+90,Read research paper on arrays,180,High,2025-11-21,Reinforcement Learning,Study
+91,Prepare resume for classification lab role,150,Low,2025-12-23,Career,Personal
+92,Monitor server logs for coding interview,240,High,2025-12-16,DevOps,Work
+93,Deploy new release: release 1.2,75,Medium,2025-11-26,Work,Urgent
+94,Prepare resume for dashboard KPIs role,60,Medium,2025-12-09,Career,Personal
+95,Train agent for monthly report task,30,High,2025-12-31,Reinforcement Learning,Study
+96,Experiment with RL env: release 1.2,180,Medium,2025-12-24,Reinforcement Learning,Study
+97,Pay electricity bill,60,High,2025-12-26,Admin,Urgent
+98,Design schema for binary classification feature,120,Medium,2026-01-01,Database,Work
+99,Collect feedback for coding interview slides,30,Medium,2025-12-07,Presentations,Non-urgent
+100,Monitor server logs for release 1.2,75,High,2025-12-04,DevOps,Work
+101,Fix deployment script,45,High,2025-11-21,DevOps,Urgent
+102,Collect feedback for release 1.2 slides,20,Medium,2025-12-29,Presentations,Non-urgent
+103,Collect feedback for priority queue slides,90,High,2025-12-30,Presentations,Study
+104,30-minute workout,45,High,2026-01-02,Wellness,Personal
+105,Implement dataset A and test complexity,150,High,2025-11-26,Algorithms,Study
+106,Create dashboard for linked list metrics,240,Medium,2025-12-24,Data Visualization,Study
+107,Optimize query for linked list table,180,Low,2025-12-21,Database,Work
+108,Tune reward for project X scenario,120,Medium,2025-12-04,Reinforcement Learning,Study
+109,Organize files for visualization sprint,150,Medium,2025-12-04,Admin,Personal
+110,Implement user authentication data structure,60,High,2025-12-10,DSA,Study
+111,Submit project report: invoice module,30,High,2026-01-02,Project,Urgent
+112,Schedule dentist appointment,90,Medium,2025-12-23,Personal,Personal
+113,Design chart for dataset A analysis,45,Low,2025-12-13,Data Visualization,Study
+114,Plan healthy meals for the week,15,Low,2025-12-25,Wellness,Personal
+115,Tune reward for classification lab scenario,75,Medium,2025-12-13,Reinforcement Learning,Study
+116,Schedule utility maintenance,150,Low,2025-12-03,Admin,Personal
+117,Create dashboard for visualization sprint metrics,90,Medium,2025-12-13,Data Visualization,Study
+118,Integrate feature coding interview into project,30,Low,2025-11-27,Project,Work
+119,Design schema for classification lab feature,90,Medium,2025-12-31,Database,Work
+120,Finish ML assignment: security audit,90,High,2025-12-18,Machine Learning,Study
+121,Buy groceries: visualization sprint,90,Medium,2025-12-18,Personal,Personal
+122,Prepare demo for arrays stakeholders,60,Low,2025-12-15,Project,Work
+123,Practice coding problems: priority queue,15,Medium,2025-11-22,DSA,Study
+124,Finalize project prototype for security audit,20,Low,2025-12-30,Project,Work
+125,Finish ML assignment: reward shaping,45,Low,2025-12-28,Machine Learning,Study
+126,Schedule dentist appointment,120,Medium,2025-12-25,Personal,Personal
+127,Collect feedback for phone interview slides,60,Low,2025-11-29,Presentations,Non-urgent
+128,Design schema for phone interview feature,20,Low,2025-11-29,Database,Work
+129,Practice coding problems: customer onboarding,15,Low,2025-12-25,DSA,Study
+130,Fix deployment script,45,High,2026-01-02,DevOps,Urgent
+131,Organize files for reward shaping,20,Medium,2025-12-08,Admin,Personal
+132,Organize files for release 1.2,20,Low,2025-12-25,Admin,Personal
+133,30-minute workout,150,Medium,2025-12-12,Wellness,Personal
+134,Prepare roadmap slides for security audit,75,High,2025-12-15,Work,Work
+135,Schedule utility maintenance,90,Low,2025-12-29,Admin,Personal
+136,Schedule utility maintenance,30,Medium,2025-12-22,Admin,Personal
+137,Fix deployment script,150,Low,2025-12-18,DevOps,Urgent
+138,Train agent for binary classification task,45,Low,2025-11-24,Reinforcement Learning,Study
+139,Implement reward shaping data structure,120,Medium,2025-12-31,DSA,Study
+140,Train agent for classification lab task,120,Low,2025-11-30,Reinforcement Learning,Study
+141,Create dashboard for convolutional model metrics,60,Medium,2025-12-27,Data Visualization,Study
+142,Prepare resume for monthly report role,15,Medium,2025-12-01,Career,Personal
+143,Code review: coding interview module,90,Medium,2025-12-04,Work,Work
+144,Prepare resume for security audit role,120,Medium,2025-11-20,Career,Personal
+145,Deploy new release: reward shaping,90,Medium,2025-12-08,Work,Urgent
+146,Monitor server logs for convolutional model,120,Medium,2025-12-11,DevOps,Work
+147,Train agent for convolutional model task,120,Medium,2025-12-05,Reinforcement Learning,Study
+148,Prepare slides for coding interview presentation,45,Medium,2025-12-23,Presentations,Work
+149,Practice presentation on coding interview,120,Medium,2025-12-26,Presentations,Non-urgent
+150,Optimize query for search feature table,45,Medium,2025-12-12,Database,Work
+151,Call classification lab,150,High,2025-11-21,Personal,Personal
+152,Prepare dataset preprocessing for performance testing,30,Medium,2025-12-20,Machine Learning,Study
+153,Client call about customer onboarding,60,Medium,2025-12-17,Work,Work
+154,Finalize project prototype for dataset A,60,Low,2025-12-19,Project,Work
+155,Client call about arrays,120,High,2025-12-29,Work,Work
+156,Set up CI/CD pipeline for invoice module,30,Low,2025-12-08,DevOps,Urgent
+157,Code review: search feature module,150,Low,2025-12-27,Work,Work
+158,Design schema for reward shaping feature,150,Medium,2025-12-17,Database,Work
+159,Implement performance testing data structure,180,Medium,2025-12-28,DSA,Study
+160,Update LinkedIn profile,240,High,2025-12-31,Career,Personal
+161,Code review: reward shaping module,30,Medium,2025-11-29,Work,Work
+162,Tune hyperparameters for linked list model,180,Medium,2025-11-21,Machine Learning,Study
+163,Design visuals for phone interview deck,60,Medium,2025-12-18,Presentations,Study
+164,Set up CI/CD pipeline for visualization sprint,240,Medium,2025-12-01,DevOps,Work
+165,Read research paper on monthly report,45,Medium,2025-12-06,Reinforcement Learning,Study
+166,Pay electricity bill,15,High,2025-12-08,Admin,Urgent
+167,Design schema for customer onboarding feature,60,Medium,2025-12-18,Database,Work
+168,Prepare resume for phone interview role,90,Low,2025-12-21,Career,Personal
+169,Implement linked list and test complexity,20,Medium,2025-12-16,Algorithms,Study
+170,Prepare resume for release 1.2 role,60,High,2025-12-03,Career,Personal
+171,Monitor server logs for customer onboarding,15,Low,2026-01-01,DevOps,Work
+172,Schedule utility maintenance,15,Low,2025-11-30,Admin,Personal
+173,Clean data for visualization of security audit,120,Low,2025-11-30,Data Visualization,Study
+174,Optimize query for security audit table,120,Low,2025-12-19,Database,Work
+175,Integrate feature binary classification into project,75,Medium,2025-11-29,Project,Work
+176,Integrate feature phone interview into project,120,Medium,2025-12-14,Project,Work
+177,Organize files for dataset A,120,High,2025-12-05,Admin,Personal
+178,Submit project report: arrays,150,Low,2025-11-19,Project,Urgent
+179,Monitor server logs for linked list,90,High,2025-12-22,DevOps,Work
+180,Integrate feature security audit into project,120,Low,2025-12-02,Project,Work
+181,Solve performance testing algorithm problems,120,Low,2025-12-20,DSA,Study
+182,Client call about security audit,180,Low,2025-11-29,Work,Work
+183,Practice coding problems: monthly report,90,High,2025-11-26,DSA,Study
+184,Create dashboard for security audit metrics,30,Medium,2025-12-07,Data Visualization,Study
+185,Optimize visualization sprint routine,90,Low,2025-12-19,Algorithms,Study
+186,Collect feedback for monthly report slides,30,Medium,2025-12-27,Presentations,Non-urgent
+187,Update LinkedIn profile,60,Low,2025-12-15,Career,Personal
+188,Prepare demo for classification lab stakeholders,60,Medium,2025-12-26,Project,Work
+189,Design schema for priority queue feature,30,Medium,2025-12-19,Database,Work
+190,Prepare demo for monthly report stakeholders,150,Medium,2025-12-09,Project,Work
+191,Pay electricity bill,45,Medium,2025-12-03,Admin,Urgent
+192,Schedule utility maintenance,75,Medium,2025-12-13,Admin,Personal
+193,Experiment with RL env: priority queue,15,High,2025-12-26,Reinforcement Learning,Study
+194,Submit project report: linked list,20,Medium,2025-12-18,Project,Urgent
+195,Review lecture notes: graphs,240,Low,2025-11-23,Machine Learning,Study
+196,Design chart for binary classification analysis,180,Medium,2025-12-30,Data Visualization,Study
+197,Deploy new release: resume for data scientist,150,Medium,2025-12-09,Work,Urgent
+198,Monitor server logs for priority queue,150,High,2025-11-23,DevOps,Work
+199,Design visuals for reward shaping deck,20,Medium,2025-11-25,Presentations,Study
+200,Create dashboard for phone interview metrics,60,Low,2025-11-21,Data Visualization,Study
+201,Submit project report: performance testing,75,Medium,2025-11-28,Project,Urgent
+202,Collect feedback for customer onboarding slides,240,Low,2025-11-29,Presentations,Work
+203,Prepare roadmap slides for arrays,180,Medium,2025-12-20,Work,Work
+204,Backup database,120,Medium,2025-12-18,Database,Work
+205,Practice coding problems: linked list,60,Medium,2025-11-29,DSA,Study
+206,Write documentation for convolutional model,180,Medium,2025-12-16,Work,Work
+207,Prepare resume for linked list role,60,High,2025-12-13,Career,Personal
+208,Schedule utility maintenance,45,Medium,2025-12-11,Admin,Personal
+209,Optimize query for phone interview table,60,High,2025-12-31,Database,Work
+210,Train agent for classification lab task,180,Low,2025-11-22,Reinforcement Learning,Study
+211,Design schema for priority queue feature,60,Low,2025-12-03,Database,Work
+212,Optimize query for reward shaping table,240,High,2025-12-05,Database,Work
+213,Monitor server logs for resume for data scientist,240,Low,2025-12-29,DevOps,Work
+214,Client call about performance testing,120,High,2025-12-12,Work,Work
+215,Update LinkedIn profile,60,Medium,2025-12-15,Career,Personal
+216,Schedule dentist appointment,150,Low,2025-12-12,Personal,Personal
+217,Optimize visualization sprint routine,30,Medium,2025-12-19,Algorithms,Study
+218,Meditation session,75,Low,2025-12-18,Wellness,Personal
+219,Code review: reward shaping module,240,Medium,2025-12-14,Work,Work
+220,Organize files for convolutional model,20,Low,2025-11-19,Admin,Personal
+221,Practice coding problems: linked list,75,Medium,2026-01-01,DSA,Study
+222,Implement security audit data structure,75,High,2025-12-03,DSA,Study
+223,Create dashboard for release 1.2 metrics,150,Medium,2025-12-28,Data Visualization,Study
+224,Prepare slides for security audit presentation,120,Low,2025-12-08,Presentations,Urgent
+225,Code review: dataset A module,15,Medium,2025-12-20,Work,Work
+226,Client call about reward shaping,150,High,2025-12-18,Work,Work
+227,Integrate feature customer onboarding into project,30,Low,2025-12-30,Project,Work
+228,Write documentation for release 1.2,90,Low,2025-12-06,Work,Work
+229,Implement model for model evaluation,120,Medium,2025-12-04,Machine Learning,Study
+230,Schedule utility maintenance,240,Medium,2025-12-30,Admin,Personal
+231,Submit project report: arrays,60,High,2025-11-26,Project,Urgent
+232,Schedule utility maintenance,240,High,2025-12-29,Admin,Personal
+233,Backup database,75,High,2025-11-27,Database,Work
+234,Plan healthy meals for the week,20,Low,2025-12-24,Wellness,Personal
+235,Practice presentation on reward shaping,75,Low,2025-12-27,Presentations,Study
+236,Solve invoice module algorithm problems,150,Medium,2025-11-30,DSA,Urgent
+237,Client call about invoice module,15,Medium,2025-12-04,Work,Urgent
+238,Optimize query for classification lab table,30,Medium,2025-11-27,Database,Work
+239,Prepare resume for dashboard KPIs role,20,Medium,2025-12-19,Career,Personal
+240,Design chart for dashboard KPIs analysis,180,High,2025-12-21,Data Visualization,Study
+241,Prepare slides for coding interview presentation,240,Medium,2025-12-18,Presentations,Study
+242,Tune hyperparameters for arrays model,90,Medium,2025-12-20,Machine Learning,Study
+243,Prepare resume for user authentication role,20,Medium,2025-11-28,Career,Personal
+244,Code review: visualization sprint module,180,Medium,2025-12-24,Work,Work
+245,Prepare resume for arrays role,180,Medium,2025-12-18,Career,Personal
+246,Optimize graphs routine,20,Low,2025-11-26,Algorithms,Study
+247,Organize files for security audit,150,Medium,2025-12-02,Admin,Personal
+248,Tune reward for reward shaping scenario,90,Medium,2025-12-18,Reinforcement Learning,Study
+249,Tune reward for coding interview scenario,20,Medium,2025-12-09,Reinforcement Learning,Study
+250,Fix deployment script,30,Medium,2025-12-19,DevOps,Urgent
+251,Client call about user authentication,20,Medium,2025-12-12,Work,Work
+252,30-minute workout,15,Medium,2025-12-24,Wellness,Personal
+253,Implement resume for data scientist and test complexity,20,Medium,2025-12-31,Algorithms,Study
+254,Meditation session,15,Low,2025-12-27,Wellness,Personal
+255,Review array and string problems,180,Medium,2025-11-28,DSA,Study
+256,Fix deployment script,20,Medium,2025-12-24,DevOps,Urgent
+257,Submit project report: visualization sprint,180,High,2025-12-16,Project,Urgent
+258,Organize files for release 1.2,180,Medium,2025-12-24,Admin,Personal
+259,Prepare dataset preprocessing for resume for data scientist,60,High,2025-12-06,Machine Learning,Study
+260,Prepare resume for binary classification role,75,High,2025-11-28,Career,Personal
+261,Design schema for arrays feature,20,High,2025-12-29,Database,Work
+262,Finish ML assignment: coding interview,150,High,2025-12-15,Machine Learning,Study
+263,Design chart for project X analysis,75,Medium,2025-12-09,Data Visualization,Study
+264,Plan healthy meals for the week,20,Low,2025-11-28,Wellness,Personal
+265,Plan weekend outing with dataset A,240,High,2025-12-17,Personal,Personal
+266,Fix deployment script,180,Medium,2025-12-06,DevOps,Urgent
+267,Prepare slides for convolutional model presentation,90,High,2026-01-01,Presentations,Non-urgent
+268,Clean data for visualization of resume for data scientist,60,High,2025-12-14,Data Visualization,Study
+269,Backup database,45,Medium,2025-12-02,Database,Work
+270,30-minute workout,60,Medium,2025-11-19,Wellness,Personal
+271,Clean data for visualization of graphs,30,High,2025-12-23,Data Visualization,Study
+272,Update LinkedIn profile,150,Low,2025-12-11,Career,Personal
+273,Write documentation for coding interview,15,Medium,2025-12-18,Work,Work
+274,Deploy new release: customer onboarding,90,Medium,2025-12-29,Work,Urgent
+275,Train agent for search feature task,90,High,2025-12-09,Reinforcement Learning,Study
+276,Plan weekend outing with linked list,75,High,2025-11-25,Personal,Personal
+277,Collect feedback for customer onboarding slides,90,Medium,2025-12-14,Presentations,Personal
+278,Prepare resume for reward shaping role,75,Low,2025-11-23,Career,Personal
+279,Optimize search feature routine,150,Medium,2025-12-11,Algorithms,Study
+280,Finalize project prototype for reward shaping,20,High,2025-12-01,Project,Work
+281,Plan weekend outing with invoice module,240,High,2025-12-29,Personal,Urgent
+282,Design chart for customer onboarding analysis,180,Medium,2025-12-25,Data Visualization,Study
+283,Monitor server logs for release 1.2,75,Low,2025-12-29,DevOps,Work
+284,Finalize project prototype for linked list,20,Medium,2025-12-29,Project,Work
+285,Review array and string problems,15,Medium,2025-11-23,DSA,Study
+286,Implement linked list data structure,15,High,2025-12-07,DSA,Study
+287,Client call about release 1.2,180,Medium,2025-12-18,Work,Work
+288,Design schema for coding interview feature,15,Medium,2025-12-25,Database,Work
+289,Set up CI/CD pipeline for binary classification,180,Medium,2025-11-28,DevOps,Work
+290,Tune hyperparameters for search feature model,75,Low,2025-11-24,Machine Learning,Study
+291,Optimize project X routine,15,High,2025-12-17,Algorithms,Study
+292,Clean data for visualization of dashboard KPIs,180,High,2025-12-12,Data Visualization,Study
+293,Implement graphs data structure,75,Medium,2025-11-22,DSA,Study
+294,Plan healthy meals for the week,75,High,2025-11-25,Wellness,Personal
+295,Optimize arrays routine,60,Medium,2025-12-31,Algorithms,Study
+296,Backup database,20,Medium,2025-11-28,Database,Work
+297,Prepare demo for security audit stakeholders,240,Medium,2025-12-27,Project,Work
+298,Update LinkedIn profile,150,Medium,2025-12-10,Career,Personal
+299,Pay electricity bill,240,Low,2025-11-24,Admin,Urgent
+300,Monitor server logs for graphs,150,Medium,2025-12-12,DevOps,Work
+301,Solve model evaluation algorithm problems,75,Low,2025-12-20,DSA,Study
+302,Practice presentation on invoice module,30,High,2025-11-25,Presentations,Urgent
+303,Optimize coding interview routine,150,High,2025-12-10,Algorithms,Study
+304,Plan healthy meals for the week,180,Medium,2025-11-29,Wellness,Personal
+305,Plan weekend outing with project X,120,High,2025-12-12,Personal,Personal
+306,Monitor server logs for reward shaping,120,Medium,2025-12-17,DevOps,Work
+307,Practice presentation on performance testing,120,Low,2025-12-01,Presentations,Personal
+308,Monitor server logs for linked list,120,Low,2025-12-13,DevOps,Work
+309,Optimize graphs routine,30,Low,2025-12-27,Algorithms,Study
+310,Call dataset A,240,Medium,2025-12-12,Personal,Personal
+311,Study phone interview algorithm,150,Low,2025-12-07,Algorithms,Study
+312,Code review: visualization sprint module,120,Low,2025-11-28,Work,Work
+313,Schedule utility maintenance,45,Low,2025-12-11,Admin,Personal
+314,Tune hyperparameters for dataset A model,90,Medium,2025-12-04,Machine Learning,Study
+315,Read research paper on convolutional model,45,High,2025-11-25,Reinforcement Learning,Study
+316,Organize files for security audit,75,Low,2025-11-27,Admin,Personal
+317,Implement model for priority queue,30,Low,2025-12-19,Machine Learning,Study
+318,Clean data for visualization of classification lab,20,High,2025-12-02,Data Visualization,Study
+319,Pay electricity bill,180,Medium,2025-11-26,Admin,Urgent
+320,Meditation session,60,High,2025-12-04,Wellness,Personal
+321,Tune reward for user authentication scenario,20,Low,2025-12-20,Reinforcement Learning,Study
+322,Design schema for classification lab feature,240,Medium,2025-12-04,Database,Work
+323,Update LinkedIn profile,90,High,2025-12-11,Career,Personal
+324,Collect feedback for project X slides,240,Medium,2025-12-22,Presentations,Personal
+325,Prepare roadmap slides for monthly report,150,Low,2025-12-21,Work,Work
+326,Study arrays algorithm,120,High,2025-12-13,Algorithms,Study
+327,Prepare demo for coding interview stakeholders,15,Medium,2025-11-23,Project,Work
+328,Finalize project prototype for coding interview,240,Medium,2025-12-26,Project,Work
+329,Prepare resume for invoice module role,15,Medium,2025-12-10,Career,Urgent
+330,Organize files for project X,240,Medium,2026-01-02,Admin,Personal
+331,Clean data for visualization of project X,30,High,2025-12-18,Data Visualization,Study
+332,Implement model for model evaluation,15,Low,2025-11-21,Machine Learning,Study
+333,Prepare demo for dashboard KPIs stakeholders,90,Low,2025-12-23,Project,Work
+334,Design chart for dataset A analysis,240,High,2025-12-11,Data Visualization,Study
+335,Pay electricity bill,75,Medium,2025-12-12,Admin,Urgent
+336,Tune reward for coding interview scenario,120,Low,2025-12-13,Reinforcement Learning,Study
+337,Finalize project prototype for priority queue,120,Medium,2025-12-22,Project,Work
+338,Practice coding problems: coding interview,90,High,2025-12-27,DSA,Study
+339,Pay electricity bill,60,Medium,2025-11-24,Admin,Urgent
+340,Prepare demo for performance testing stakeholders,120,Medium,2025-12-16,Project,Work
+341,Renew subscription: convolutional model,120,High,2025-12-11,Personal,Personal
+342,Optimize query for visualization sprint table,240,Low,2025-11-22,Database,Work
+343,Write documentation for convolutional model,150,Low,2026-01-01,Work,Work
+344,Buy groceries: invoice module,180,Medium,2025-12-17,Personal,Urgent
+345,Review lecture notes: user authentication,45,Low,2025-12-12,Machine Learning,Study
+346,Integrate feature customer onboarding into project,15,Medium,2026-01-01,Project,Work
+347,Design chart for convolutional model analysis,120,Low,2025-12-25,Data Visualization,Study
+348,Plan weekend outing with convolutional model,90,Medium,2025-12-06,Personal,Personal
+349,Prepare slides for classification lab presentation,30,Medium,2025-12-13,Presentations,Non-urgent
+350,Deploy new release: visualization sprint,120,High,2025-12-28,Work,Urgent
+351,Implement model evaluation data structure,20,High,2025-11-23,DSA,Study
+352,Create dashboard for phone interview metrics,120,Low,2026-01-01,Data Visualization,Study
+353,Schedule utility maintenance,75,Medium,2025-12-24,Admin,Personal
+354,Implement performance testing and test complexity,30,Medium,2026-01-02,Algorithms,Study
+355,Set up CI/CD pipeline for convolutional model,150,High,2025-12-01,DevOps,Work
+356,30-minute workout,120,High,2025-12-24,Wellness,Personal
+357,Optimize query for linked list table,150,High,2025-11-24,Database,Work
+358,Deploy new release: arrays,120,Medium,2025-12-15,Work,Urgent
+359,Organize files for user authentication,30,Low,2025-12-30,Admin,Personal
+360,Write documentation for linked list,240,Medium,2025-11-27,Work,Work
+361,Organize files for security audit,180,High,2025-11-27,Admin,Personal
+362,Read research paper on search feature,150,High,2025-11-29,Reinforcement Learning,Study
+363,Call phone interview,45,Medium,2025-12-22,Personal,Personal
+364,Practice coding problems: visualization sprint,45,Medium,2025-12-24,DSA,Study
+365,Solve security audit algorithm problems,60,Medium,2025-11-24,DSA,Study
+366,Optimize project X routine,180,Low,2025-11-28,Algorithms,Study
+367,Plan weekend outing with coding interview,180,Medium,2025-12-25,Personal,Personal
+368,Finish ML assignment: user authentication,15,Low,2025-12-25,Machine Learning,Study
+369,Solve customer onboarding algorithm problems,90,Medium,2025-11-20,DSA,Study
+370,Clean data for visualization of monthly report,60,Medium,2025-12-08,Data Visualization,Study
+371,Create dashboard for resume for data scientist metrics,90,Medium,2025-11-23,Data Visualization,Study
+372,Update LinkedIn profile,120,Medium,2025-12-18,Career,Personal
+373,Design visuals for release 1.2 deck,30,Medium,2025-12-09,Presentations,Personal
+374,Experiment with RL env: convolutional model,150,Medium,2025-12-09,Reinforcement Learning,Study
+375,Collect feedback for search feature slides,60,Medium,2025-11-28,Presentations,Study
+376,Implement model for arrays,180,Medium,2025-11-29,Machine Learning,Study
+377,Schedule utility maintenance,75,High,2025-11-29,Admin,Personal
+378,Clean data for visualization of linked list,120,Low,2025-12-20,Data Visualization,Study
+379,Finish ML assignment: arrays,150,Medium,2025-12-04,Machine Learning,Study
+380,Design visuals for dataset A deck,15,Medium,2025-12-27,Presentations,Urgent
+381,Practice coding problems: search feature,90,High,2025-12-05,DSA,Study
+382,Prepare resume for arrays role,75,High,2025-11-22,Career,Personal
+383,Design schema for model evaluation feature,75,Medium,2025-11-23,Database,Work
+384,Tune reward for monthly report scenario,60,Low,2025-12-28,Reinforcement Learning,Study
+385,Monitor server logs for search feature,30,Low,2025-12-14,DevOps,Work
+386,Prepare demo for monthly report stakeholders,75,Low,2025-12-01,Project,Work
+387,Design schema for arrays feature,150,High,2025-11-21,Database,Work
+388,Call priority queue,150,Medium,2025-12-27,Personal,Personal
+389,Study binary classification algorithm,180,Medium,2025-12-14,Algorithms,Study
+390,Design schema for performance testing feature,180,Medium,2025-12-21,Database,Work
+391,Implement phone interview and test complexity,180,Medium,2025-11-20,Algorithms,Study
+392,Prepare demo for resume for data scientist stakeholders,20,Low,2025-12-26,Project,Work
+393,Practice coding problems: release 1.2,120,Medium,2025-12-30,DSA,Study
+394,Plan healthy meals for the week,45,Medium,2025-12-26,Wellness,Personal
+395,Create dashboard for dashboard KPIs metrics,240,Medium,2025-12-13,Data Visualization,Study
+396,Schedule dentist appointment,180,Low,2025-11-26,Personal,Personal
+397,Prepare slides for linked list presentation,75,Medium,2025-12-15,Presentations,Work
+398,Tune reward for coding interview scenario,15,Medium,2025-12-22,Reinforcement Learning,Study
+399,Design visuals for resume for data scientist deck,120,Medium,2025-12-09,Presentations,Work
+400,Clean data for visualization of binary classification,150,Medium,2026-01-01,Data Visualization,Study
+401,Monitor server logs for visualization sprint,180,Medium,2025-12-04,DevOps,Work
+402,Review array and string problems,60,Low,2025-12-02,DSA,Study
+403,Practice interview questions: priority queue,75,Medium,2025-12-24,Career,Personal
+404,Plan healthy meals for the week,60,High,2026-01-01,Wellness,Personal
+405,Implement arrays and test complexity,75,Low,2025-11-28,Algorithms,Study
+406,Practice coding problems: performance testing,20,Medium,2025-12-17,DSA,Study
+407,Fix deployment script,120,High,2025-12-23,DevOps,Urgent
+408,Review array and string problems,20,Medium,2025-12-26,DSA,Study
+409,Practice presentation on dataset A,240,Low,2025-12-03,Presentations,Work
+410,Finish ML assignment: graphs,75,Medium,2025-11-25,Machine Learning,Study
+411,Set up CI/CD pipeline for classification lab,150,Low,2025-11-29,DevOps,Work
+412,Tune reward for priority queue scenario,240,High,2025-12-07,Reinforcement Learning,Study
+413,Prepare demo for security audit stakeholders,15,Low,2025-11-24,Project,Work
+414,Monitor server logs for reward shaping,150,Medium,2025-11-21,DevOps,Work
+415,Renew subscription: project X,15,Low,2025-12-14,Personal,Personal
+416,Meditation session,60,Low,2025-11-19,Wellness,Personal
+417,Practice coding problems: binary classification,60,Medium,2025-12-30,DSA,Study
+418,Optimize priority queue routine,30,Low,2025-12-18,Algorithms,Study
+419,Solve search feature algorithm problems,75,High,2025-12-18,DSA,Study
+420,Fix deployment script,30,High,2025-12-10,DevOps,Urgent
+421,Meditation session,240,Low,2025-11-30,Wellness,Personal
+422,Design schema for arrays feature,90,Medium,2025-11-24,Database,Work
+423,Read research paper on project X,30,Medium,2025-12-04,Reinforcement Learning,Study
+424,Implement model for arrays,45,Medium,2025-12-06,Machine Learning,Study
+425,Prepare demo for customer onboarding stakeholders,180,High,2025-12-30,Project,Work
+426,Finalize project prototype for dataset A,240,High,2025-12-08,Project,Work
+427,Renew subscription: resume for data scientist,150,Low,2025-12-08,Personal,Personal
+428,Update LinkedIn profile,60,Medium,2025-12-03,Career,Personal
+429,Practice presentation on priority queue,30,Medium,2025-12-27,Presentations,Personal
+430,Tune reward for monthly report scenario,240,Low,2025-12-04,Reinforcement Learning,Study
+431,Monitor server logs for user authentication,150,Medium,2025-12-12,DevOps,Work
+432,Prepare roadmap slides for search feature,15,Low,2025-12-21,Work,Work
+433,Practice presentation on project X,75,Low,2025-12-17,Presentations,Study
+434,Set up CI/CD pipeline for phone interview,180,Medium,2025-12-21,DevOps,Work
+435,Create dashboard for linked list metrics,30,Medium,2025-12-18,Data Visualization,Study
+436,Backup database,120,Medium,2025-12-08,Database,Work
+437,Update LinkedIn profile,60,Low,2025-12-02,Career,Personal
+438,Backup database,90,Medium,2025-11-23,Database,Work
+439,Study user authentication algorithm,120,High,2025-12-15,Algorithms,Study
+440,Schedule dentist appointment,240,Low,2025-12-12,Personal,Personal
+441,Tune reward for arrays scenario,90,High,2025-12-31,Reinforcement Learning,Study
+442,Organize files for invoice module,240,Low,2025-11-26,Admin,Urgent
+443,Plan weekend outing with arrays,150,High,2025-12-03,Personal,Personal
+444,Pay electricity bill,60,Medium,2025-12-23,Admin,Urgent
+445,Tune reward for reward shaping scenario,45,Medium,2025-11-28,Reinforcement Learning,Study
+446,Solve coding interview algorithm problems,20,High,2025-12-31,DSA,Study
+447,Read research paper on reward shaping,45,High,2025-12-27,Reinforcement Learning,Study
+448,Tune hyperparameters for release 1.2 model,240,Medium,2025-11-22,Machine Learning,Study
+449,Prepare slides for arrays presentation,120,High,2025-12-02,Presentations,Study
+450,Plan weekend outing with performance testing,45,Low,2025-12-25,Personal,Personal
+451,Prepare demo for reward shaping stakeholders,60,Low,2025-12-31,Project,Work
+452,Study graphs algorithm,60,Medium,2025-12-24,Algorithms,Study
+453,Design schema for project X feature,240,Medium,2025-12-24,Database,Work
+454,Create dashboard for convolutional model metrics,240,Medium,2025-12-22,Data Visualization,Study
+455,Integrate feature graphs into project,30,Medium,2025-11-30,Project,Work
+456,Plan healthy meals for the week,45,Low,2025-12-08,Wellness,Personal
+457,Organize files for invoice module,120,Low,2025-12-24,Admin,Urgent
+458,Tune reward for monthly report scenario,150,High,2025-12-04,Reinforcement Learning,Study
+459,Solve binary classification algorithm problems,240,High,2025-12-17,DSA,Study
+460,Schedule utility maintenance,150,Medium,2025-12-01,Admin,Personal
+461,Implement model for arrays,240,Medium,2025-11-21,Machine Learning,Study
+462,Pay electricity bill,180,Medium,2025-12-24,Admin,Urgent
+463,Collect feedback for model evaluation slides,75,Medium,2025-11-19,Presentations,Work
+464,Prepare slides for coding interview presentation,120,Low,2026-01-02,Presentations,Non-urgent
+465,Update LinkedIn profile,45,Medium,2025-12-07,Career,Personal
+466,Tune reward for monthly report scenario,240,Medium,2025-12-05,Reinforcement Learning,Study
+467,Integrate feature linked list into project,20,Low,2025-12-19,Project,Work
+468,Meditation session,75,Medium,2025-11-21,Wellness,Personal
+469,Backup database,30,High,2025-12-24,Database,Work
+470,Design schema for coding interview feature,90,Medium,2025-12-01,Database,Work
+471,Finalize project prototype for arrays,180,Low,2025-12-20,Project,Work
+472,Optimize resume for data scientist routine,75,Medium,2025-12-20,Algorithms,Study
+473,Practice interview questions: coding interview,120,Medium,2025-12-11,Career,Personal
+474,Schedule dentist appointment,150,Medium,2025-12-23,Personal,Personal
+475,Set up CI/CD pipeline for dashboard KPIs,15,Low,2025-11-23,DevOps,Work
+476,Organize files for dataset A,15,Medium,2025-12-29,Admin,Personal
+477,Prepare slides for phone interview presentation,30,High,2025-12-21,Presentations,Urgent
+478,Submit project report: release 1.2,240,Medium,2025-12-28,Project,Urgent
+479,Clean data for visualization of priority queue,15,High,2025-12-24,Data Visualization,Study
+480,Read research paper on classification lab,150,Medium,2025-12-23,Reinforcement Learning,Study
+481,Practice coding problems: dashboard KPIs,240,Medium,2025-11-30,DSA,Study
+482,Client call about dashboard KPIs,30,High,2025-12-28,Work,Work
+483,Implement convolutional model and test complexity,60,Low,2025-11-24,Algorithms,Study
+484,Integrate feature linked list into project,180,High,2026-01-02,Project,Work
+485,Design visuals for resume for data scientist deck,20,Medium,2025-12-30,Presentations,Study
+486,Write documentation for arrays,90,Medium,2025-11-22,Work,Work
+487,Set up CI/CD pipeline for phone interview,30,High,2025-12-16,DevOps,Work
+488,Fix deployment script,20,Low,2025-11-21,DevOps,Urgent
+489,Practice presentation on phone interview,180,Medium,2025-11-21,Presentations,Study
+490,Fix deployment script,180,Medium,2025-11-30,DevOps,Urgent
+491,Schedule utility maintenance,45,Medium,2025-12-14,Admin,Personal
+492,Deploy new release: project X,180,High,2025-12-13,Work,Urgent
+493,Monitor server logs for binary classification,90,Low,2025-11-27,DevOps,Work
+494,Plan healthy meals for the week,20,Medium,2025-12-11,Wellness,Personal
+495,Finish ML assignment: graphs,45,Low,2025-12-10,Machine Learning,Study
+496,Design schema for release 1.2 feature,90,Low,2025-12-09,Database,Work
+497,Implement model for linked list,120,High,2025-12-24,Machine Learning,Study
+498,Tune reward for project X scenario,240,Medium,2025-12-13,Reinforcement Learning,Study
+499,Prepare roadmap slides for performance testing,45,Medium,2025-11-24,Work,Work
+500,Solve arrays algorithm problems,240,High,2025-12-13,DSA,Study
+501,Prepare demo for search feature stakeholders,20,High,2025-12-08,Project,Work
+502,Design chart for visualization sprint analysis,20,High,2025-11-30,Data Visualization,Study
+503,Tune reward for monthly report scenario,150,Medium,2025-11-25,Reinforcement Learning,Study
+504,Finish ML assignment: convolutional model,150,High,2025-12-27,Machine Learning,Study
+505,Meditation session,15,Medium,2025-12-13,Wellness,Personal
+506,30-minute workout,150,Low,2025-12-04,Wellness,Personal
+507,Design schema for project X feature,240,Medium,2025-11-27,Database,Work
+508,Review array and string problems,120,High,2025-11-29,DSA,Study
+509,Train agent for graphs task,60,Medium,2025-11-23,Reinforcement Learning,Study
+510,Prepare demo for reward shaping stakeholders,240,Medium,2025-12-28,Project,Work
+511,Collect feedback for search feature slides,30,Medium,2025-12-14,Presentations,Personal
+512,Organize files for arrays,75,Medium,2025-12-16,Admin,Personal
+513,Organize files for release 1.2,30,Medium,2025-12-27,Admin,Personal
+514,Update LinkedIn profile,75,High,2025-12-14,Career,Personal
+515,Prepare demo for coding interview stakeholders,240,Medium,2025-12-25,Project,Work
+516,30-minute workout,90,Medium,2025-12-14,Wellness,Personal
+517,Submit project report: customer onboarding,45,Medium,2025-12-23,Project,Urgent
+518,Plan weekend outing with classification lab,120,Low,2025-12-02,Personal,Personal
+519,Design chart for phone interview analysis,20,Low,2025-12-15,Data Visualization,Study
+520,Fix deployment script,240,Medium,2025-12-05,DevOps,Urgent
+521,Set up CI/CD pipeline for phone interview,90,Low,2025-11-23,DevOps,Work
+522,Clean data for visualization of priority queue,180,Medium,2025-12-21,Data Visualization,Study
+523,Organize files for graphs,150,High,2025-12-12,Admin,Personal
+524,Practice interview questions: release 1.2,240,Low,2025-11-25,Career,Personal
+525,30-minute workout,240,Medium,2025-12-30,Wellness,Personal
+526,Backup database,240,Medium,2025-12-14,Database,Work
+527,Meditation session,20,High,2025-12-05,Wellness,Personal
+528,Practice presentation on linked list,75,Medium,2026-01-01,Presentations,Non-urgent
+529,Practice interview questions: invoice module,75,Low,2025-12-19,Career,Urgent
+530,Deploy new release: graphs,20,High,2025-11-28,Work,Urgent
+531,Prepare demo for binary classification stakeholders,120,Low,2025-12-22,Project,Work
+532,Design chart for priority queue analysis,20,Medium,2026-01-02,Data Visualization,Study
+533,Design chart for user authentication analysis,60,High,2025-11-26,Data Visualization,Study
+534,Implement model for security audit,20,Medium,2025-11-29,Machine Learning,Study
+535,Update LinkedIn profile,30,Medium,2025-12-10,Career,Personal
+536,Implement linked list and test complexity,45,Low,2025-12-29,Algorithms,Study
+537,Schedule dentist appointment,240,Medium,2025-11-20,Personal,Personal
+538,Practice interview questions: model evaluation,120,Medium,2025-12-13,Career,Personal
+539,Review lecture notes: model evaluation,60,Low,2025-11-23,Machine Learning,Study
+540,Backup database,30,Medium,2025-12-01,Database,Work
+541,Create dashboard for visualization sprint metrics,240,Low,2025-12-22,Data Visualization,Study
+542,Fix deployment script,90,Medium,2025-12-26,DevOps,Urgent
+543,Deploy new release: convolutional model,120,Medium,2026-01-01,Work,Urgent
+544,Prepare resume for release 1.2 role,180,High,2025-11-27,Career,Personal
+545,Submit project report: reward shaping,60,High,2025-12-12,Project,Urgent
+546,Update LinkedIn profile,90,Medium,2025-11-27,Career,Personal
+547,Optimize query for graphs table,30,Medium,2025-12-23,Database,Work
+548,Practice interview questions: project X,150,High,2025-12-07,Career,Personal
+549,Schedule dentist appointment,120,Medium,2025-12-11,Personal,Personal
+550,Tune hyperparameters for invoice module model,45,Low,2025-12-24,Machine Learning,Urgent
+551,Optimize priority queue routine,90,Medium,2025-12-15,Algorithms,Study
+552,Prepare resume for priority queue role,30,High,2025-11-20,Career,Personal
+553,30-minute workout,15,Medium,2025-12-23,Wellness,Personal
+554,Solve linked list algorithm problems,180,Medium,2025-12-20,DSA,Study
+555,Optimize search feature routine,180,High,2025-12-23,Algorithms,Study
+556,Schedule utility maintenance,15,Low,2025-12-17,Admin,Personal
+557,Study graphs algorithm,20,Medium,2025-12-30,Algorithms,Study
+558,30-minute workout,15,Medium,2025-12-11,Wellness,Personal
+559,Pay electricity bill,20,Low,2025-12-04,Admin,Urgent
+560,Design visuals for phone interview deck,180,Medium,2025-11-29,Presentations,Non-urgent
+561,Schedule dentist appointment,15,Medium,2025-12-23,Personal,Personal
+562,Solve binary classification algorithm problems,60,Medium,2025-12-06,DSA,Study
+563,Organize files for resume for data scientist,20,High,2025-12-15,Admin,Personal
+564,Implement model for security audit,30,Medium,2025-11-27,Machine Learning,Study
+565,Practice presentation on phone interview,75,Low,2026-01-01,Presentations,Urgent
+566,Create dashboard for customer onboarding metrics,240,Medium,2025-12-15,Data Visualization,Study
+567,Tune reward for user authentication scenario,240,Low,2025-11-24,Reinforcement Learning,Study
+568,Train agent for phone interview task,75,Medium,2025-12-20,Reinforcement Learning,Study
+569,Submit project report: coding interview,20,Medium,2025-12-18,Project,Urgent
+570,Monitor server logs for phone interview,75,Low,2025-12-23,DevOps,Work
+571,Experiment with RL env: graphs,45,Medium,2025-12-09,Reinforcement Learning,Study
+572,Schedule utility maintenance,150,Medium,2025-12-25,Admin,Personal
+573,Schedule utility maintenance,240,Low,2025-11-21,Admin,Personal
+574,Write documentation for classification lab,20,Low,2025-11-29,Work,Work
+575,Design chart for classification lab analysis,90,High,2026-01-02,Data Visualization,Study
+576,Call project X,60,High,2025-12-12,Personal,Personal
+577,Practice coding problems: convolutional model,240,Low,2025-11-29,DSA,Study
+578,Tune hyperparameters for security audit model,60,Medium,2025-12-03,Machine Learning,Study
+579,Read research paper on phone interview,20,High,2025-12-19,Reinforcement Learning,Study
+580,Code review: customer onboarding module,45,Medium,2025-12-17,Work,Work
+581,Finish ML assignment: phone interview,75,Low,2025-12-16,Machine Learning,Study
+582,Update LinkedIn profile,20,High,2025-11-24,Career,Personal
+583,Update LinkedIn profile,75,Medium,2025-12-08,Career,Personal
+584,Renew subscription: invoice module,240,Low,2025-11-28,Personal,Urgent
+585,Prepare roadmap slides for customer onboarding,15,Medium,2025-11-29,Work,Work
+586,Design chart for coding interview analysis,45,Medium,2025-11-28,Data Visualization,Study
+587,Tune reward for model evaluation scenario,20,Low,2025-11-27,Reinforcement Learning,Study
+588,30-minute workout,90,Medium,2025-12-16,Wellness,Personal
+589,Finalize project prototype for reward shaping,60,Medium,2025-12-04,Project,Work
+590,Optimize release 1.2 routine,180,Medium,2026-01-02,Algorithms,Study
+591,Implement model for model evaluation,150,Medium,2025-12-01,Machine Learning,Study
+592,Prepare resume for performance testing role,240,High,2025-12-04,Career,Personal
+593,Design chart for search feature analysis,45,Medium,2025-12-27,Data Visualization,Study
+594,Prepare roadmap slides for classification lab,75,Low,2025-11-27,Work,Work
+595,Tune reward for convolutional model scenario,150,Medium,2025-12-19,Reinforcement Learning,Study
+596,30-minute workout,180,High,2025-12-05,Wellness,Personal
+597,Prepare slides for dataset A presentation,90,Medium,2025-12-29,Presentations,Non-urgent
+598,Meditation session,90,High,2025-12-23,Wellness,Personal
+599,Optimize invoice module routine,60,High,2025-11-24,Algorithms,Urgent
+600,Study invoice module algorithm,150,Medium,2025-12-26,Algorithms,Urgent
+601,Monitor server logs for resume for data scientist,240,High,2026-01-02,DevOps,Work
+602,Experiment with RL env: dataset A,45,High,2025-12-16,Reinforcement Learning,Study
+603,Write documentation for release 1.2,180,High,2025-12-31,Work,Work
+604,Practice interview questions: coding interview,30,High,2025-11-27,Career,Personal
+605,Update LinkedIn profile,120,Low,2025-12-22,Career,Personal
+606,Optimize visualization sprint routine,30,Medium,2025-12-06,Algorithms,Study
+607,Update LinkedIn profile,75,Low,2025-12-06,Career,Personal
+608,Study visualization sprint algorithm,180,Medium,2025-12-20,Algorithms,Study
+609,Clean data for visualization of convolutional model,15,Medium,2025-12-25,Data Visualization,Study
+610,Call project X,60,Low,2025-12-25,Personal,Personal
+611,Monitor server logs for search feature,45,Medium,2025-11-19,DevOps,Work
+612,Finish ML assignment: reward shaping,15,Medium,2025-12-13,Machine Learning,Study
+613,Schedule dentist appointment,150,Low,2025-12-30,Personal,Personal
+614,Experiment with RL env: binary classification,45,Medium,2025-12-09,Reinforcement Learning,Study
+615,Practice coding problems: customer onboarding,75,High,2026-01-01,DSA,Study
+616,Review lecture notes: reward shaping,150,Low,2025-12-14,Machine Learning,Study
+617,Write documentation for performance testing,60,Medium,2025-12-24,Work,Work
+618,Create dashboard for convolutional model metrics,45,Medium,2025-12-08,Data Visualization,Study
+619,Practice interview questions: reward shaping,120,Medium,2025-12-20,Career,Personal
+620,30-minute workout,150,Low,2025-12-04,Wellness,Personal
+621,Buy groceries: graphs,15,High,2025-12-11,Personal,Personal
+622,Monitor server logs for classification lab,75,High,2025-12-31,DevOps,Work
+623,Train agent for search feature task,45,Medium,2025-12-04,Reinforcement Learning,Study
+624,Tune reward for dataset A scenario,30,Medium,2025-11-24,Reinforcement Learning,Study
+625,Review lecture notes: dashboard KPIs,90,Medium,2025-12-12,Machine Learning,Study
+626,Clean data for visualization of user authentication,180,High,2025-11-27,Data Visualization,Study
+627,Fix deployment script,180,Medium,2025-12-16,DevOps,Urgent
+628,Set up CI/CD pipeline for reward shaping,60,Medium,2025-12-09,DevOps,Work
+629,Meditation session,75,Medium,2025-12-06,Wellness,Personal
+630,Prepare slides for model evaluation presentation,30,Low,2025-12-26,Presentations,Study
+631,Buy groceries: project X,120,Medium,2025-12-15,Personal,Personal
+632,Prepare roadmap slides for convolutional model,45,Medium,2025-12-18,Work,Work
+633,Practice coding problems: user authentication,30,Low,2025-12-08,DSA,Study
+634,Organize files for phone interview,180,High,2025-12-09,Admin,Personal
+635,Buy groceries: phone interview,45,Low,2025-12-14,Personal,Personal
+636,Study resume for data scientist algorithm,60,Medium,2025-11-30,Algorithms,Study
+637,Tune hyperparameters for linked list model,150,Medium,2025-12-04,Machine Learning,Study
+638,Write documentation for search feature,30,High,2025-11-22,Work,Work
+639,Pay electricity bill,45,Low,2025-12-12,Admin,Urgent
+640,Monitor server logs for security audit,20,Medium,2025-12-05,DevOps,Work
+641,Pay electricity bill,20,High,2025-12-30,Admin,Urgent
+642,Create dashboard for user authentication metrics,75,High,2025-12-18,Data Visualization,Study
+643,Review lecture notes: customer onboarding,90,Low,2025-12-14,Machine Learning,Study
+644,Create dashboard for arrays metrics,240,Medium,2025-12-11,Data Visualization,Study
+645,Practice presentation on visualization sprint,60,Medium,2025-11-28,Presentations,Study
+646,Design schema for release 1.2 feature,45,Medium,2025-12-20,Database,Work
+647,Tune reward for dataset A scenario,20,Medium,2025-11-27,Reinforcement Learning,Study
+648,Experiment with RL env: security audit,150,High,2025-12-23,Reinforcement Learning,Study
+649,30-minute workout,75,Medium,2025-12-20,Wellness,Personal
+650,Prepare demo for arrays stakeholders,60,High,2025-12-09,Project,Work
+651,Backup database,60,High,2025-12-19,Database,Work
+652,Implement customer onboarding and test complexity,45,Low,2025-11-25,Algorithms,Study
+653,Practice presentation on visualization sprint,150,Low,2025-11-22,Presentations,Work
+654,Optimize query for convolutional model table,30,High,2025-12-26,Database,Work
+655,Prepare demo for customer onboarding stakeholders,15,Medium,2025-12-11,Project,Work
+656,Design schema for invoice module feature,180,Low,2025-12-20,Database,Urgent
+657,Implement project X and test complexity,120,High,2025-11-22,Algorithms,Study
+658,Practice presentation on classification lab,150,Medium,2025-12-10,Presentations,Non-urgent
+659,Practice presentation on binary classification,30,Low,2025-12-09,Presentations,Study
+660,Review lecture notes: customer onboarding,30,Low,2025-12-22,Machine Learning,Study
+661,Schedule utility maintenance,75,Medium,2025-12-31,Admin,Personal
+662,Read research paper on binary classification,60,Medium,2025-11-29,Reinforcement Learning,Study
+663,Prepare resume for security audit role,120,Medium,2025-11-30,Career,Personal
+664,Practice interview questions: phone interview,180,Low,2025-12-03,Career,Personal
+665,Monitor server logs for project X,90,Medium,2026-01-02,DevOps,Work
+666,Solve project X algorithm problems,15,Low,2025-12-25,DSA,Study
+667,Read research paper on project X,180,Medium,2025-12-28,Reinforcement Learning,Study
+668,Prepare slides for priority queue presentation,30,Medium,2025-11-23,Presentations,Work
+669,Prepare demo for project X stakeholders,240,Low,2025-11-24,Project,Work
+670,Organize files for resume for data scientist,240,Medium,2025-12-10,Admin,Personal
+671,Create dashboard for visualization sprint metrics,45,High,2025-11-23,Data Visualization,Study
+672,Prepare demo for search feature stakeholders,15,High,2025-12-17,Project,Work
+673,Prepare resume for project X role,90,Medium,2025-12-13,Career,Personal
+674,Integrate feature search feature into project,120,Low,2025-12-25,Project,Work
+675,Monitor server logs for reward shaping,30,Medium,2025-11-21,DevOps,Work
+676,Practice coding problems: binary classification,60,Low,2025-11-23,DSA,Study
+677,Finalize project prototype for arrays,30,Medium,2025-12-24,Project,Work
+678,Deploy new release: release 1.2,180,Low,2025-11-20,Work,Urgent
+679,Experiment with RL env: release 1.2,90,High,2025-11-25,Reinforcement Learning,Study
+680,Finalize project prototype for model evaluation,90,Medium,2025-12-23,Project,Work
+681,Review array and string problems,45,High,2025-12-14,DSA,Study
+682,Design schema for priority queue feature,30,High,2025-11-19,Database,Work
+683,Read research paper on performance testing,240,Medium,2025-12-19,Reinforcement Learning,Study
+684,Prepare slides for classification lab presentation,45,High,2025-12-07,Presentations,Study
+685,Create dashboard for performance testing metrics,90,Medium,2025-12-31,Data Visualization,Study
+686,Practice coding problems: security audit,150,Medium,2025-12-12,DSA,Study
+687,Train agent for project X task,120,High,2025-12-17,Reinforcement Learning,Study
+688,Design chart for reward shaping analysis,60,Medium,2025-11-28,Data Visualization,Study
+689,Plan healthy meals for the week,20,High,2025-12-11,Wellness,Personal
+690,Plan healthy meals for the week,180,High,2025-11-22,Wellness,Personal
+691,Schedule utility maintenance,90,Low,2026-01-01,Admin,Personal
+692,Schedule utility maintenance,45,Medium,2025-11-24,Admin,Personal
+693,Read research paper on dashboard KPIs,180,Low,2025-12-25,Reinforcement Learning,Study
+694,Monitor server logs for invoice module,20,Low,2025-12-17,DevOps,Urgent
+695,Schedule dentist appointment,45,High,2025-12-16,Personal,Personal
+696,Write documentation for model evaluation,240,High,2025-12-27,Work,Work
+697,Review array and string problems,20,High,2025-12-24,DSA,Study
+698,Train agent for visualization sprint task,150,Medium,2025-11-19,Reinforcement Learning,Study
+699,Plan healthy meals for the week,180,Medium,2025-12-15,Wellness,Personal
+700,Write documentation for invoice module,30,Medium,2025-12-26,Work,Urgent
+701,30-minute workout,180,Low,2025-12-07,Wellness,Personal
+702,Organize files for convolutional model,90,Medium,2025-12-30,Admin,Personal
+703,Clean data for visualization of release 1.2,120,High,2025-12-06,Data Visualization,Study
+704,Experiment with RL env: release 1.2,180,Medium,2025-12-14,Reinforcement Learning,Study
+705,Tune hyperparameters for binary classification model,45,High,2025-12-19,Machine Learning,Study
+706,Review array and string problems,75,Low,2025-12-08,DSA,Study
+707,Review array and string problems,240,High,2025-12-03,DSA,Study
+708,Call coding interview,120,Low,2025-12-09,Personal,Personal
+709,Implement release 1.2 data structure,240,High,2025-12-17,DSA,Study
+710,Collect feedback for coding interview slides,120,Low,2025-12-12,Presentations,Study
+711,Study user authentication algorithm,60,Medium,2025-12-14,Algorithms,Study
+712,Plan weekend outing with customer onboarding,15,High,2025-12-01,Personal,Personal
+713,Pay electricity bill,15,Medium,2025-12-12,Admin,Urgent
+714,Update LinkedIn profile,75,Low,2025-12-21,Career,Personal
+715,Read research paper on resume for data scientist,15,High,2025-12-20,Reinforcement Learning,Study
+716,Optimize query for project X table,120,Medium,2025-12-11,Database,Work
+717,Finalize project prototype for visualization sprint,20,Medium,2025-12-13,Project,Work
+718,Review lecture notes: customer onboarding,45,Low,2025-12-30,Machine Learning,Study
+719,Practice presentation on visualization sprint,240,Medium,2025-11-20,Presentations,Study
+720,Create dashboard for security audit metrics,30,Medium,2025-11-19,Data Visualization,Study
+721,Design visuals for release 1.2 deck,60,Medium,2025-12-30,Presentations,Personal
+722,Tune reward for convolutional model scenario,120,Medium,2025-12-18,Reinforcement Learning,Study
+723,Implement customer onboarding data structure,20,High,2025-12-31,DSA,Study
+724,Schedule utility maintenance,240,Medium,2025-12-07,Admin,Personal
+725,Practice coding problems: priority queue,20,Medium,2025-12-06,DSA,Study
+726,Fix deployment script,60,Medium,2025-12-30,DevOps,Urgent
+727,Solve invoice module algorithm problems,150,Low,2025-11-22,DSA,Urgent
+728,Plan healthy meals for the week,240,Medium,2025-11-27,Wellness,Personal
+729,Update LinkedIn profile,120,Low,2025-12-05,Career,Personal
+730,Tune reward for arrays scenario,15,Medium,2025-12-25,Reinforcement Learning,Study
+731,Pay electricity bill,45,Medium,2025-12-29,Admin,Urgent
+732,Meditation session,75,Medium,2025-11-29,Wellness,Personal
+733,Organize files for monthly report,30,Medium,2025-12-19,Admin,Personal
+734,Call coding interview,150,Low,2025-11-30,Personal,Personal
+735,Fix deployment script,20,High,2025-12-03,DevOps,Urgent
+736,Prepare resume for graphs role,75,Medium,2025-12-26,Career,Personal
+737,Implement search feature data structure,120,High,2025-12-29,DSA,Study
+738,Design schema for release 1.2 feature,20,Medium,2025-12-01,Database,Work
+739,Study resume for data scientist algorithm,90,Medium,2025-12-15,Algorithms,Study
+740,Review lecture notes: invoice module,45,Medium,2025-12-25,Machine Learning,Urgent
+741,Create dashboard for binary classification metrics,30,Low,2025-12-20,Data Visualization,Study
+742,Finalize project prototype for binary classification,240,High,2025-12-17,Project,Work
+743,Solve project X algorithm problems,180,Low,2025-12-20,DSA,Study
+744,30-minute workout,180,Medium,2025-12-16,Wellness,Personal
+745,Tune reward for priority queue scenario,90,High,2025-12-23,Reinforcement Learning,Study
+746,Design visuals for classification lab deck,75,Low,2025-12-22,Presentations,Work
+747,Finish ML assignment: security audit,45,High,2025-12-11,Machine Learning,Study
+748,Solve search feature algorithm problems,90,Medium,2025-12-08,DSA,Study
+749,Buy groceries: dataset A,60,Low,2025-12-18,Personal,Personal
+750,Practice interview questions: release 1.2,150,Medium,2026-01-01,Career,Personal
+751,Call priority queue,75,Low,2025-11-29,Personal,Personal
+752,Meditation session,45,High,2025-11-27,Wellness,Personal
+753,Prepare slides for customer onboarding presentation,150,High,2025-12-12,Presentations,Study
+754,Train agent for monthly report task,180,High,2025-11-22,Reinforcement Learning,Study
+755,Set up CI/CD pipeline for security audit,15,High,2025-11-26,DevOps,Work
+756,Tune reward for arrays scenario,20,Medium,2025-12-19,Reinforcement Learning,Study
+757,Update LinkedIn profile,240,Medium,2025-12-08,Career,Personal
+758,Read research paper on resume for data scientist,150,Medium,2025-12-27,Reinforcement Learning,Study
+759,Update LinkedIn profile,20,Medium,2025-12-28,Career,Personal
+760,Deploy new release: search feature,20,Medium,2025-12-27,Work,Urgent
+761,Design visuals for dashboard KPIs deck,45,Medium,2025-12-15,Presentations,Personal
+762,Buy groceries: monthly report,120,Low,2026-01-02,Personal,Personal
+763,Design chart for reward shaping analysis,15,High,2025-11-24,Data Visualization,Study
+764,Prepare roadmap slides for resume for data scientist,120,High,2025-11-24,Work,Work
+765,Plan healthy meals for the week,20,Low,2025-12-30,Wellness,Personal
+766,Collect feedback for performance testing slides,60,Medium,2025-11-25,Presentations,Work
+767,Pay electricity bill,75,Low,2025-12-09,Admin,Urgent
+768,Read research paper on search feature,15,High,2025-11-27,Reinforcement Learning,Study
+769,Monitor server logs for project X,75,Medium,2025-12-17,DevOps,Work
+770,Optimize query for coding interview table,20,Medium,2025-12-10,Database,Work
+771,Buy groceries: arrays,90,Low,2025-12-06,Personal,Personal
+772,Schedule utility maintenance,120,Low,2025-12-30,Admin,Personal
+773,30-minute workout,30,Medium,2025-11-22,Wellness,Personal
+774,Pay electricity bill,90,Low,2025-12-19,Admin,Urgent
+775,Plan healthy meals for the week,120,High,2025-12-13,Wellness,Personal
+776,Meditation session,15,Low,2025-11-27,Wellness,Personal
+777,Design chart for search feature analysis,90,Medium,2025-11-23,Data Visualization,Study
+778,Review array and string problems,240,Medium,2025-12-25,DSA,Study
+779,Practice interview questions: reward shaping,240,Low,2025-12-22,Career,Personal
+780,Optimize phone interview routine,180,High,2025-12-31,Algorithms,Study
+781,Update LinkedIn profile,75,Medium,2025-12-30,Career,Personal
+782,Experiment with RL env: monthly report,180,High,2025-12-30,Reinforcement Learning,Study
+783,Plan weekend outing with priority queue,120,Low,2025-11-23,Personal,Personal
+784,Meditation session,45,Medium,2025-12-06,Wellness,Personal
+785,Prepare dataset preprocessing for reward shaping,150,Medium,2025-12-14,Machine Learning,Study
+786,Pay electricity bill,120,Medium,2025-12-25,Admin,Urgent
+787,Create dashboard for priority queue metrics,120,Medium,2025-12-20,Data Visualization,Study
+788,Practice interview questions: classification lab,20,Medium,2025-11-21,Career,Personal
+789,Optimize classification lab routine,20,Low,2025-12-28,Algorithms,Study
+790,Fix deployment script,150,High,2025-12-31,DevOps,Urgent
+791,Design chart for convolutional model analysis,15,Low,2025-12-18,Data Visualization,Study
+792,Integrate feature phone interview into project,240,Medium,2025-12-17,Project,Work
+793,Client call about resume for data scientist,45,High,2025-12-11,Work,Work
+794,Organize files for performance testing,150,Medium,2026-01-02,Admin,Personal
+795,Client call about project X,120,High,2025-12-15,Work,Work
+796,Deploy new release: release 1.2,45,High,2025-12-14,Work,Urgent
+797,Collect feedback for model evaluation slides,75,High,2025-12-15,Presentations,Study
+798,Monitor server logs for customer onboarding,20,Low,2025-12-17,DevOps,Work
+799,Clean data for visualization of customer onboarding,150,High,2025-12-20,Data Visualization,Study
+800,Prepare dataset preprocessing for coding interview,15,Medium,2025-12-16,Machine Learning,Study
+801,Organize files for priority queue,150,Low,2025-11-30,Admin,Personal
+802,Practice interview questions: project X,30,High,2025-12-31,Career,Personal
+803,Design schema for binary classification feature,150,Low,2025-12-15,Database,Work
+804,Design schema for reward shaping feature,60,Medium,2025-12-10,Database,Work
+805,Implement invoice module data structure,30,Medium,2026-01-02,DSA,Urgent
+806,Practice interview questions: performance testing,150,Low,2025-12-24,Career,Personal
+807,Set up CI/CD pipeline for model evaluation,45,Medium,2025-12-07,DevOps,Work
+808,Fix deployment script,30,Low,2025-12-30,DevOps,Urgent
+809,Plan weekend outing with monthly report,240,Medium,2025-11-26,Personal,Personal
+810,Meditation session,120,Medium,2025-12-31,Wellness,Personal
+811,Prepare resume for resume for data scientist role,150,Medium,2025-12-16,Career,Personal
+812,30-minute workout,20,High,2025-11-28,Wellness,Personal
+813,Finish ML assignment: model evaluation,60,Low,2025-11-29,Machine Learning,Study
+814,Review array and string problems,15,Medium,2025-12-07,DSA,Study
+815,Prepare slides for convolutional model presentation,120,High,2026-01-01,Presentations,Non-urgent
+816,Pay electricity bill,240,Medium,2025-12-04,Admin,Urgent
+817,Optimize performance testing routine,240,High,2025-12-13,Algorithms,Study
+818,Tune reward for resume for data scientist scenario,75,Low,2025-11-22,Reinforcement Learning,Study
+819,Implement model for model evaluation,180,Low,2025-12-17,Machine Learning,Study
+820,Pay electricity bill,240,Medium,2025-12-26,Admin,Urgent
+821,Optimize release 1.2 routine,45,Low,2025-12-01,Algorithms,Study
+822,Implement project X data structure,240,High,2025-11-30,DSA,Study
+823,Practice interview questions: search feature,90,High,2025-12-06,Career,Personal
+824,Implement invoice module and test complexity,30,Medium,2025-12-05,Algorithms,Urgent
+825,Implement model for linked list,30,High,2025-12-09,Machine Learning,Study
+826,Backup database,180,Low,2025-12-08,Database,Work
+827,Clean data for visualization of monthly report,75,High,2025-12-09,Data Visualization,Study
+828,Study project X algorithm,150,High,2025-12-21,Algorithms,Study
+829,Renew subscription: monthly report,150,Medium,2025-12-11,Personal,Personal
+830,Practice presentation on resume for data scientist,75,Medium,2025-12-07,Presentations,Work
+831,Plan healthy meals for the week,120,Low,2025-12-30,Wellness,Personal
+832,Finish ML assignment: resume for data scientist,75,Medium,2025-12-30,Machine Learning,Study
+833,Design schema for reward shaping feature,15,Medium,2025-12-09,Database,Work
+834,Read research paper on arrays,60,Medium,2025-12-07,Reinforcement Learning,Study
+835,Prepare dataset preprocessing for convolutional model,150,Low,2025-12-17,Machine Learning,Study
+836,Create dashboard for performance testing metrics,240,High,2025-12-21,Data Visualization,Study
+837,Client call about project X,150,Medium,2025-12-29,Work,Work
+838,Code review: resume for data scientist module,240,Low,2026-01-01,Work,Work
+839,Read research paper on model evaluation,150,Low,2025-12-16,Reinforcement Learning,Study
+840,Set up CI/CD pipeline for coding interview,240,High,2025-12-18,DevOps,Work
+841,Prepare resume for dataset A role,20,High,2025-11-30,Career,Personal
+842,Meditation session,20,Medium,2025-12-03,Wellness,Personal
+843,Implement arrays data structure,120,Medium,2025-12-16,DSA,Study
+844,Submit project report: arrays,240,High,2025-11-19,Project,Urgent
+845,Monitor server logs for release 1.2,20,Low,2025-12-26,DevOps,Work
+846,Finish ML assignment: convolutional model,150,High,2026-01-01,Machine Learning,Study
+847,Practice coding problems: performance testing,120,Medium,2025-12-31,DSA,Study
+848,Tune hyperparameters for project X model,150,High,2025-12-14,Machine Learning,Study
+849,Plan healthy meals for the week,240,High,2026-01-01,Wellness,Personal
+850,Plan healthy meals for the week,75,Low,2025-11-19,Wellness,Personal
+851,Optimize invoice module routine,20,High,2025-12-25,Algorithms,Urgent
+852,Optimize query for monthly report table,150,Low,2025-12-08,Database,Work
+853,Design visuals for model evaluation deck,90,Low,2025-12-21,Presentations,Work
+854,Schedule dentist appointment,180,Low,2025-12-01,Personal,Personal
+855,Code review: resume for data scientist module,180,Low,2025-12-24,Work,Work
+856,Clean data for visualization of monthly report,20,Medium,2025-11-23,Data Visualization,Study
+857,Practice coding problems: model evaluation,180,Medium,2025-12-10,DSA,Study
+858,Finalize project prototype for resume for data scientist,240,High,2025-12-07,Project,Work
+859,Backup database,75,Medium,2025-12-10,Database,Work
+860,Design schema for performance testing feature,180,High,2025-12-25,Database,Work
+861,Prepare demo for graphs stakeholders,30,High,2025-12-04,Project,Work
+862,30-minute workout,240,Medium,2025-12-12,Wellness,Personal
+863,Call priority queue,120,Medium,2025-12-08,Personal,Personal
+864,Clean data for visualization of search feature,30,Medium,2025-11-24,Data Visualization,Study
+865,Schedule utility maintenance,150,High,2025-12-29,Admin,Personal
+866,Client call about classification lab,150,Medium,2025-12-26,Work,Work
+867,Optimize query for customer onboarding table,45,Low,2025-12-24,Database,Work
+868,Implement security audit data structure,30,Medium,2025-12-03,DSA,Study
+869,Plan healthy meals for the week,60,High,2025-12-21,Wellness,Personal
+870,Study arrays algorithm,75,Medium,2025-12-31,Algorithms,Study
+871,Practice presentation on dashboard KPIs,30,Medium,2025-11-30,Presentations,Non-urgent
+872,Design schema for invoice module feature,120,Low,2025-11-21,Database,Urgent
+873,Collect feedback for reward shaping slides,20,Medium,2025-12-03,Presentations,Study
+874,Set up CI/CD pipeline for dashboard KPIs,75,Medium,2025-12-18,DevOps,Work
+875,Finish ML assignment: security audit,75,High,2025-12-22,Machine Learning,Study
+876,Fix deployment script,60,Medium,2025-12-25,DevOps,Urgent
+877,Renew subscription: security audit,90,Medium,2025-12-30,Personal,Personal
+878,Pay electricity bill,60,Medium,2025-12-03,Admin,Urgent
+879,Implement convolutional model and test complexity,75,Medium,2025-12-19,Algorithms,Study
+880,Backup database,30,Medium,2025-12-03,Database,Work
+881,Prepare roadmap slides for security audit,60,High,2025-11-30,Work,Work
+882,Call release 1.2,20,Medium,2025-12-15,Personal,Personal
+883,Meditation session,20,Medium,2025-12-19,Wellness,Personal
+884,Create dashboard for customer onboarding metrics,30,Medium,2025-12-15,Data Visualization,Study
+885,Review lecture notes: dataset A,30,Medium,2025-11-29,Machine Learning,Study
+886,Plan weekend outing with dataset A,180,High,2025-11-29,Personal,Personal
+887,Solve dashboard KPIs algorithm problems,90,Medium,2025-12-25,DSA,Study
+888,Set up CI/CD pipeline for coding interview,240,Low,2025-11-24,DevOps,Work
+889,Collect feedback for release 1.2 slides,120,Low,2025-11-29,Presentations,Work
+890,Schedule utility maintenance,30,Low,2025-11-30,Admin,Personal
+891,Design schema for dashboard KPIs feature,60,High,2026-01-01,Database,Work
+892,Integrate feature release 1.2 into project,180,High,2025-12-13,Project,Work
+893,Experiment with RL env: search feature,15,High,2025-12-21,Reinforcement Learning,Study
+894,Fix deployment script,180,High,2025-12-19,DevOps,Urgent
+895,Design schema for dataset A feature,150,Medium,2025-11-26,Database,Work
+896,Write documentation for resume for data scientist,30,Low,2025-12-23,Work,Work
+897,Pay electricity bill,240,Medium,2025-12-15,Admin,Urgent
+898,Submit project report: phone interview,150,Medium,2025-12-19,Project,Urgent
+899,Meditation session,180,Low,2026-01-02,Wellness,Personal
+900,Backup database,30,Medium,2025-12-03,Database,Work
+901,Pay electricity bill,180,Low,2025-12-15,Admin,Urgent
+902,Solve classification lab algorithm problems,15,Medium,2025-11-26,DSA,Study
+903,Study arrays algorithm,240,High,2025-12-09,Algorithms,Study
+904,Train agent for search feature task,30,Medium,2025-12-26,Reinforcement Learning,Study
+905,Review array and string problems,90,Medium,2025-12-28,DSA,Study
+906,Implement model evaluation data structure,90,Medium,2025-12-24,DSA,Study
+907,Create dashboard for convolutional model metrics,150,Medium,2025-12-05,Data Visualization,Study
+908,Review array and string problems,90,Medium,2025-12-31,DSA,Study
+909,Code review: linked list module,30,High,2025-12-21,Work,Work
+910,Train agent for monthly report task,180,Medium,2025-11-22,Reinforcement Learning,Study
+911,Renew subscription: security audit,15,Low,2025-11-28,Personal,Personal
+912,Clean data for visualization of graphs,20,High,2025-12-03,Data Visualization,Study
+913,Submit project report: release 1.2,15,Medium,2025-12-14,Project,Urgent
+914,Design schema for dashboard KPIs feature,60,Medium,2025-12-27,Database,Work
+915,Review lecture notes: security audit,120,Medium,2025-12-01,Machine Learning,Study
+916,Organize files for dashboard KPIs,60,High,2025-12-27,Admin,Personal
+917,Optimize phone interview routine,45,Medium,2026-01-01,Algorithms,Study
+918,Implement model for reward shaping,240,High,2025-11-29,Machine Learning,Study
+919,Deploy new release: arrays,75,Medium,2025-12-14,Work,Urgent
+920,Backup database,15,Medium,2025-11-23,Database,Work
+921,Prepare roadmap slides for performance testing,150,Low,2025-12-11,Work,Work
+922,Prepare demo for reward shaping stakeholders,180,Low,2025-12-18,Project,Work
+923,Read research paper on visualization sprint,30,Medium,2025-11-25,Reinforcement Learning,Study
+924,Study dashboard KPIs algorithm,60,Medium,2025-11-26,Algorithms,Study
+925,Plan healthy meals for the week,150,Low,2025-12-25,Wellness,Personal
+926,Implement arrays data structure,180,Medium,2025-12-04,DSA,Study
+927,Meditation session,240,Medium,2025-12-26,Wellness,Personal
+928,Pay electricity bill,20,Medium,2025-12-13,Admin,Urgent
+929,Set up CI/CD pipeline for resume for data scientist,45,Low,2025-12-15,DevOps,Work
+930,Submit project report: phone interview,60,High,2025-11-24,Project,Urgent
+931,Train agent for user authentication task,150,Low,2025-12-19,Reinforcement Learning,Study
+932,Prepare demo for model evaluation stakeholders,180,Medium,2026-01-01,Project,Work
+933,Collect feedback for coding interview slides,45,High,2025-12-04,Presentations,Personal
+934,Practice presentation on model evaluation,45,Low,2025-12-11,Presentations,Work
+935,30-minute workout,20,Medium,2025-12-31,Wellness,Personal
+936,Clean data for visualization of classification lab,150,Low,2025-12-19,Data Visualization,Study
+937,Prepare demo for priority queue stakeholders,180,Low,2025-12-20,Project,Work
+938,Plan weekend outing with visualization sprint,90,High,2025-12-25,Personal,Personal
+939,Buy groceries: dashboard KPIs,90,Medium,2025-12-23,Personal,Personal
+940,Prepare dataset preprocessing for convolutional model,90,Low,2025-11-30,Machine Learning,Study
+941,Create dashboard for phone interview metrics,150,Medium,2026-01-02,Data Visualization,Study
+942,Finish ML assignment: resume for data scientist,45,Medium,2025-11-25,Machine Learning,Study
+943,Prepare demo for release 1.2 stakeholders,60,High,2025-12-05,Project,Work
+944,Design visuals for priority queue deck,180,Medium,2025-11-30,Presentations,Urgent
+945,Experiment with RL env: graphs,75,Medium,2025-12-14,Reinforcement Learning,Study
+946,Implement project X data structure,180,High,2025-12-25,DSA,Study
+947,Set up CI/CD pipeline for search feature,60,Low,2025-12-24,DevOps,Work
+948,Tune reward for model evaluation scenario,30,Low,2025-11-28,Reinforcement Learning,Study
+949,Create dashboard for project X metrics,90,Medium,2025-12-29,Data Visualization,Study
+950,Optimize coding interview routine,75,Low,2025-12-08,Algorithms,Study
+951,Practice coding problems: arrays,20,Medium,2025-11-22,DSA,Study
+952,Design visuals for priority queue deck,240,High,2025-12-10,Presentations,Personal
+953,Prepare demo for monthly report stakeholders,150,Low,2025-12-05,Project,Work
+954,Submit project report: graphs,20,Medium,2026-01-01,Project,Urgent
+955,Backup database,180,Medium,2025-12-23,Database,Work
+956,Call convolutional model,75,Medium,2025-12-20,Personal,Personal
+957,Plan healthy meals for the week,20,Medium,2025-12-07,Wellness,Personal
+958,Clean data for visualization of invoice module,30,Medium,2025-12-10,Data Visualization,Urgent
+959,Tune reward for user authentication scenario,20,High,2025-12-03,Reinforcement Learning,Study
+960,Prepare demo for security audit stakeholders,60,Medium,2025-12-27,Project,Work
+961,Fix deployment script,120,Low,2025-12-12,DevOps,Urgent
+962,Practice interview questions: dashboard KPIs,120,Medium,2025-11-30,Career,Personal
+963,Pay electricity bill,45,Medium,2026-01-02,Admin,Urgent
+964,Update LinkedIn profile,30,Medium,2025-11-25,Career,Personal
+965,Write documentation for monthly report,15,High,2025-12-14,Work,Work
+966,Study search feature algorithm,60,Medium,2025-11-24,Algorithms,Study
+967,Fix deployment script,45,High,2025-12-07,DevOps,Urgent
+968,Clean data for visualization of invoice module,30,Medium,2025-11-29,Data Visualization,Urgent
+969,Finish ML assignment: resume for data scientist,75,Low,2025-12-09,Machine Learning,Study
+970,Schedule utility maintenance,150,Low,2025-12-24,Admin,Personal
+971,Create dashboard for phone interview metrics,150,High,2025-12-27,Data Visualization,Study
+972,Clean data for visualization of coding interview,240,Low,2025-12-16,Data Visualization,Study
+973,Optimize security audit routine,150,Medium,2025-12-11,Algorithms,Study
+974,Clean data for visualization of reward shaping,20,Medium,2025-12-12,Data Visualization,Study
+975,Train agent for invoice module task,60,High,2025-12-22,Reinforcement Learning,Urgent
+976,Pay electricity bill,60,Medium,2025-11-19,Admin,Urgent
+977,Prepare resume for priority queue role,60,High,2025-12-16,Career,Personal
+978,Meditation session,45,Low,2025-12-24,Wellness,Personal
+979,Finalize project prototype for graphs,150,Medium,2025-12-04,Project,Work
+980,Renew subscription: arrays,45,Medium,2025-12-16,Personal,Personal
+981,Set up CI/CD pipeline for dashboard KPIs,180,Low,2026-01-01,DevOps,Work
+982,Review array and string problems,150,Low,2025-12-15,DSA,Study
+983,Prepare slides for project X presentation,30,Medium,2025-12-29,Presentations,Urgent
+984,Optimize query for visualization sprint table,180,Medium,2025-12-09,Database,Work
+985,Review lecture notes: dataset A,150,High,2025-11-25,Machine Learning,Study
+986,Review array and string problems,120,Medium,2025-12-03,DSA,Study
+987,Code review: classification lab module,120,High,2025-12-15,Work,Work
+988,Implement convolutional model data structure,120,Medium,2025-11-21,DSA,Study
+989,Submit project report: invoice module,15,Medium,2025-12-14,Project,Urgent
+990,Prepare roadmap slides for priority queue,30,High,2025-12-05,Work,Work
+991,Schedule utility maintenance,20,Low,2025-12-04,Admin,Personal
+992,Tune reward for reward shaping scenario,15,High,2025-11-25,Reinforcement Learning,Study
+993,Optimize model evaluation routine,120,Medium,2025-12-08,Algorithms,Study
+994,Finalize project prototype for security audit,15,Medium,2025-12-24,Project,Work
+995,Study visualization sprint algorithm,120,Medium,2025-12-01,Algorithms,Study
+996,Submit project report: resume for data scientist,45,Low,2025-12-04,Project,Urgent
+997,Fix deployment script,15,High,2025-12-06,DevOps,Urgent
+998,Backup database,45,High,2025-11-21,Database,Work
+999,Design schema for priority queue feature,180,High,2025-11-24,Database,Work
+1000,Practice presentation on priority queue,20,Medium,2025-12-10,Presentations,Study

@@ -1,0 +1,877 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Study Planner with Smart Reminders 🤖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    
+    .container {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px;
+      animation: fadeIn 0.5s ease-in;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    h1 {
+      color: #667eea;
+      margin-bottom: 10px;
+      font-size: 32px;
+      text-align: center;
+    }
+    
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    
+    .card {
+      background: #f8f9fa;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 20px;
+      border: 1px solid #e0e0e0;
+    }
+    
+    .card h3 {
+      color: #333;
+      margin-bottom: 15px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 15px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: 2px solid #e0e0e0;
+      font-size: 15px;
+      font-family: inherit;
+      transition: border-color 0.3s;
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+    
+    button {
+      padding: 12px 24px;
+      margin: 8px 8px 8px 0;
+      cursor: pointer;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: none;
+      color: white;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    }
+    
+    button:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+    }
+    
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    
+    button.secondary {
+      background: #6c757d;
+      box-shadow: 0 4px 15px rgba(108, 117, 125, 0.4);
+    }
+    
+    button.success {
+      background: #28a745;
+      box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+    }
+    
+    button.danger {
+      background: #dc3545;
+      box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+    }
+    
+    .output {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #e0e0e0;
+      margin-top: 15px;
+      white-space: pre-wrap;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      max-height: 400px;
+      overflow-y: auto;
+      color: #333;
+    }
+    
+    .output.error {
+      background: #fff5f5;
+      border-color: #fc8181;
+      color: #c53030;
+    }
+    
+    .output.success {
+      background: #f0fff4;
+      border-color: #68d391;
+      color: #2f855a;
+    }
+    
+    .user-info {
+      background: #e6f2ff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .hidden {
+      display: none !important;
+    }
+    
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #e0e0e0;
+      flex-wrap: wrap;
+    }
+    
+    .tab {
+      padding: 12px 20px;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #666;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s;
+      font-weight: 600;
+    }
+    
+    .tab.active {
+      color: #667eea;
+      border-bottom-color: #667eea;
+    }
+    
+    .task-item {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border-left: 4px solid #667eea;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .task-item h4 {
+      color: #333;
+      margin-bottom: 8px;
+    }
+    
+    .task-item .meta {
+      display: flex;
+      gap: 15px;
+      font-size: 13px;
+      color: #666;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #e0e0e0;
+      color: #333;
+    }
+    
+    .badge.high { background: #fee; color: #c53030; }
+    .badge.medium { background: #ffeaa7; color: #e17055; }
+    .badge.low { background: #dfe6e9; color: #636e72; }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    
+    .stat-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px solid #e0e0e0;
+      text-align: center;
+    }
+    
+    .stat-card .value {
+      font-size: 32px;
+      font-weight: bold;
+      color: #667eea;
+      margin: 10px 0;
+    }
+    
+    .stat-card .label {
+      font-size: 14px;
+      color: #666;
+    }
+    
+    .reminder-info {
+      background: #fff3cd;
+      border: 1px solid #ffc107;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    
+    .reminder-info strong {
+      color: #856404;
+    }
+    
+    .phone-input-group {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    
+    .phone-input-group input {
+      flex: 1;
+    }
+    
+    .loading {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 3px solid rgba(255,255,255,.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s ease-in-out infinite;
+      margin-left: 8px;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🤖 AI Study Planner with Smart Reminders</h1>
+    <p class="subtitle">Powered by Reinforcement Learning • SMS/Push Notifications</p>
+
+    <!-- AUTH SECTION -->
+    <div id="authSection">
+      <div class="card">
+        <h3>Welcome! Please sign in</h3>
+        <input id="authEmail" type="email" placeholder="Email address" />
+        <input id="authPassword" type="password" placeholder="Password (min 6 chars)" />
+        <input id="authName" type="text" placeholder="Your name (optional)" />
+        <button id="btnLogin">Sign In</button>
+        <button id="btnSignup" class="secondary">Create Account</button>
+        <div id="authOutput" class="output hidden"></div>
+      </div>
+    </div>
+
+    <!-- MAIN APP SECTION -->
+    <div id="mainSection" class="hidden">
+      <div class="user-info">
+        <span id="userDisplay">Loading...</span>
+        <button id="btnLogout" class="danger">Logout</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="create">📝 Create Task</button>
+        <button class="tab" data-tab="tasks">📋 Active Tasks</button>
+        <button class="tab" data-tab="completed">✅ Completed</button>
+        <button class="tab" data-tab="reminders">⏰ Reminders</button>
+        <button class="tab" data-tab="stats">📊 RL Stats</button>
+      </div>
+
+      <!-- CREATE TASK TAB -->
+      <div class="tab-content active" data-tab="create">
+        <div class="card">
+          <h3>📱 Phone Number for Reminders</h3>
+          <div class="phone-input-group">
+            <input id="userPhone" type="tel" placeholder="+1234567890 (with country code)" />
+            <button id="btnSavePhone" class="secondary">Save Number</button>
+          </div>
+          <p style="font-size: 13px; color: #666; margin-top: 8px;">
+            💡 Add your phone number to receive SMS reminders at optimal times!
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Enter Your Task</h3>
+          <textarea id="taskInput" rows="4" placeholder="Example: Call mom at 12 PM tomorrow. Important and should take 20 minutes.">Call mom at 12 PM tomorrow</textarea>
+          <button id="btnParseTask">🤖 Parse & Analyze Task</button>
+          <button id="btnSaveWithReminder" class="success">💾 Save + Schedule Smart Reminder</button>
+          <div id="parseOutput" class="output hidden"></div>
+        </div>
+      </div>
+
+      <!-- MY TASKS TAB -->
+      <div class="tab-content" data-tab="tasks">
+        <div class="card">
+          <h3>Your Active Tasks</h3>
+          <button id="btnRefreshTasks" class="secondary">🔄 Refresh</button>
+          <div id="tasksOutput" class="output">No tasks yet. Create your first task!</div>
+        </div>
+      </div>
+
+      <!-- COMPLETED TASKS TAB -->
+      <div class="tab-content" data-tab="completed">
+        <div class="card">
+          <h3>✅ Completed & Skipped Tasks</h3>
+          <button id="btnRefreshCompleted" class="secondary">🔄 Refresh</button>
+          <div id="completedOutput" class="output">No completed tasks yet.</div>
+        </div>
+      </div>
+
+      <!-- REMINDERS TAB -->
+      <div class="tab-content" data-tab="reminders">
+        <div class="card">
+          <h3>⏰ Pending Smart Reminders</h3>
+          <button id="btnRefreshReminders" class="secondary">🔄 Refresh</button>
+          <div id="remindersOutput" class="output">Loading reminders...</div>
+        </div>
+      </div>
+
+      <!-- RL STATS TAB -->
+      <div class="tab-content" data-tab="stats">
+        <div class="card">
+          <h3>📊 Reinforcement Learning Statistics</h3>
+          <button id="btnRefreshStats" class="secondary">🔄 Refresh Stats</button>
+          <div id="statsOutput"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = window.location.origin;
+    
+    let currentUser = null;
+    let currentTab = 'create';
+    let lastParsedTask = null;
+    let userPhone = localStorage.getItem('userPhone') || '';
+
+    // DOM Elements
+    const authSection = document.getElementById('authSection');
+    const mainSection = document.getElementById('mainSection');
+    const authEmail = document.getElementById('authEmail');
+    const authPassword = document.getElementById('authPassword');
+    const authName = document.getElementById('authName');
+    const btnLogin = document.getElementById('btnLogin');
+    const btnSignup = document.getElementById('btnSignup');
+    const btnLogout = document.getElementById('btnLogout');
+    const authOutput = document.getElementById('authOutput');
+    const userDisplay = document.getElementById('userDisplay');
+    const userPhoneInput = document.getElementById('userPhone');
+    const btnSavePhone = document.getElementById('btnSavePhone');
+    const taskInput = document.getElementById('taskInput');
+    const btnParseTask = document.getElementById('btnParseTask');
+    const btnSaveWithReminder = document.getElementById('btnSaveWithReminder');
+    const parseOutput = document.getElementById('parseOutput');
+    const tasksOutput = document.getElementById('tasksOutput');
+    const btnRefreshTasks = document.getElementById('btnRefreshTasks');
+    const completedOutput = document.getElementById('completedOutput');
+    const btnRefreshCompleted = document.getElementById('btnRefreshCompleted');
+    const remindersOutput = document.getElementById('remindersOutput');
+    const btnRefreshReminders = document.getElementById('btnRefreshReminders');
+    const statsOutput = document.getElementById('statsOutput');
+    const btnRefreshStats = document.getElementById('btnRefreshStats');
+
+    // Load saved phone number
+    if (userPhone) {
+      userPhoneInput.value = userPhone;
+    }
+
+    // Utility Functions
+    function showOutput(element, message, type = 'info') {
+      element.classList.remove('hidden', 'error', 'success');
+      if (type === 'error') element.classList.add('error');
+      if (type === 'success') element.classList.add('success');
+      element.textContent = typeof message === 'object' ? JSON.stringify(message, null, 2) : message;
+    }
+
+    function setLoading(button, loading) {
+      if (loading) {
+        button.dataset.originalText = button.textContent;
+        button.innerHTML = button.textContent + ' <span class="loading"></span>';
+        button.disabled = true;
+      } else {
+        button.textContent = button.dataset.originalText || button.textContent.replace(/\s*<span.*<\/span>/, '');
+        button.disabled = false;
+      }
+    }
+
+    async function apiCall(endpoint, options = {}) {
+      const url = `${API_BASE}${endpoint}`;
+      try {
+        const response = await fetch(url, {
+          ...options,
+          credentials: 'include',
+          headers: {
+            'Content-Type': 'application/json',
+            ...(options.headers || {})
+          }
+        });
+        
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || data.message || `HTTP ${response.status}`);
+        return data;
+      } catch (error) {
+        console.error('API Error:', error);
+        throw error;
+      }
+    }
+
+    // Auth Functions
+    async function checkAuth() {
+      try {
+        const data = await apiCall('/auth/me');
+        currentUser = data;
+        showMainApp();
+      } catch {
+        showAuthScreen();
+      }
+    }
+
+    function showAuthScreen() {
+      authSection.classList.remove('hidden');
+      mainSection.classList.add('hidden');
+    }
+
+    function showMainApp() {
+      authSection.classList.add('hidden');
+      mainSection.classList.remove('hidden');
+      userDisplay.textContent = `👤 ${currentUser.name || currentUser.email}`;
+      loadUserStats();
+    }
+
+    btnSignup.onclick = async () => {
+      const email = authEmail.value.trim();
+      const password = authPassword.value;
+      const name = authName.value.trim();
+
+      if (!email || !password) {
+        showOutput(authOutput, 'Please enter email and password', 'error');
+        return;
+      }
+
+      if (password.length < 6) {
+        showOutput(authOutput, 'Password must be at least 6 characters', 'error');
+        return;
+      }
+
+      setLoading(btnSignup, true);
+      try {
+        await apiCall('/auth/signup', {
+          method: 'POST',
+          body: JSON.stringify({ email, password, display_name: name || email.split('@')[0] })
+        });
+        
+        showOutput(authOutput, `Account created! Logging you in...`, 'success');
+        setTimeout(() => btnLogin.click(), 1000);
+      } catch (error) {
+        showOutput(authOutput, `Signup failed: ${error.message}`, 'error');
+      } finally {
+        setLoading(btnSignup, false);
+      }
+    };
+
+    btnLogin.onclick = async () => {
+      const email = authEmail.value.trim();
+      const password = authPassword.value;
+
+      if (!email || !password) {
+        showOutput(authOutput, 'Please enter email and password', 'error');
+        return;
+      }
+
+      setLoading(btnLogin, true);
+      try {
+        const data = await apiCall('/auth/login', {
+          method: 'POST',
+          body: JSON.stringify({ email, password })
+        });
+        showOutput(authOutput, 'Login successful!', 'success');
+        currentUser = { email: data.email, name: data.display_name };
+        setTimeout(() => showMainApp(), 500);
+      } catch (error) {
+        showOutput(authOutput, `Login failed: ${error.message}`, 'error');
+      } finally {
+        setLoading(btnLogin, false);
+      }
+    };
+
+    btnLogout.onclick = async () => {
+      try {
+        await apiCall('/auth/logout', { method: 'POST' });
+        currentUser = null;
+        showAuthScreen();
+      } catch (error) {
+        alert('Logout failed: ' + error.message);
+      }
+    };
+
+    // Phone Number
+    btnSavePhone.onclick = () => {
+      const phone = userPhoneInput.value.trim();
+      if (!phone) {
+        alert('Please enter a phone number');
+        return;
+      }
+      localStorage.setItem('userPhone', phone);
+      userPhone = phone;
+      alert('✅ Phone number saved! You will receive SMS reminders.');
+    };
+
+    // Task Functions
+    btnParseTask.onclick = async () => {
+      const text = taskInput.value.trim();
+      if (!text) {
+        showOutput(parseOutput, 'Please enter a task description', 'error');
+        return;
+      }
+
+      setLoading(btnParseTask, true);
+      try {
+        showOutput(parseOutput, '🤖 Parsing task with AI...', 'info');
+        const parsed = await apiCall('/parse_task', {
+          method: 'POST',
+          body: JSON.stringify({ text })
+        });
+
+        showOutput(parseOutput, '🧠 Classifying task...', 'info');
+        const classified = await apiCall('/predict_class', {
+          method: 'POST',
+          body: JSON.stringify({
+            description: parsed.description || text,
+            duration_mins: parsed.duration_mins || 60,
+            priority: parsed.priority || 'Medium'
+          })
+        });
+
+        lastParsedTask = { ...parsed, predicted_label: classified.predicted_label };
+        
+        const result = `✅ Task Analyzed Successfully!
+
+📝 Description: ${parsed.description || text}
+⏱️ Duration: ${parsed.duration_mins || 60} minutes
+🎯 Priority: ${parsed.priority || 'Medium'}
+📅 Deadline: ${parsed.deadline || 'Not specified'}
+📚 Subject: ${parsed.subject || 'General'}
+🏷️ Classification: ${classified.predicted_label}
+
+💡 Ready to save! Click "Save + Schedule Smart Reminder" below.`;
+        
+        showOutput(parseOutput, result, 'success');
+      } catch (error) {
+        showOutput(parseOutput, `❌ Error: ${error.message}`, 'error');
+      } finally {
+        setLoading(btnParseTask, false);
+      }
+    };
+
+    btnSaveWithReminder.onclick = async () => {
+      if (!lastParsedTask) {
+        showOutput(parseOutput, 'Please parse a task first!', 'error');
+        return;
+      }
+
+      setLoading(btnSaveWithReminder, true);
+      try {
+        showOutput(parseOutput, '💾 Saving task...', 'info');
+        
+        // Add phone number to task data
+        const taskData = { ...lastParsedTask, user_phone: userPhone || null };
+        
+        const saveResult = await apiCall('/save_task', {
+          method: 'POST',
+          body: JSON.stringify(taskData)
+        });
+
+        // Schedule smart reminder
+        showOutput(parseOutput, '🤖 Scheduling smart reminder with RL...', 'info');
+        const reminderResult = await apiCall('/schedule_reminder', {
+          method: 'POST',
+          body: JSON.stringify({
+            task_id: saveResult.task_id,
+            task_data: taskData,
+            user_phone: userPhone || null
+          })
+        });
+
+        const result = `🎉 Success! Task Saved & Smart Reminder Scheduled!
+
+Task ID: ${saveResult.task_id}
+⏰ Reminder Time: ${new Date(reminderResult.reminder_time).toLocaleString()}
+
+🤖 The RL agent analyzed your patterns and chose the optimal reminder time!
+📱 You will receive an SMS notification at this time.
+
+💡 When you complete this task, mark it complete so the RL agent can learn!`;
+        
+        showOutput(parseOutput, result, 'success');
+        lastParsedTask = null;
+        taskInput.value = '';
+      } catch (error) {
+        showOutput(parseOutput, `❌ Error: ${error.message}`, 'error');
+      } finally {
+        setLoading(btnSaveWithReminder, false);
+      }
+    };
+
+    btnRefreshTasks.onclick = async () => {
+      setLoading(btnRefreshTasks, true);
+      try {
+        const data = await apiCall('/get_tasks');
+        if (data.tasks && data.tasks.length > 0) {
+          let html = '';
+          data.tasks.forEach(task => {
+            const priority = (task.priority || 'medium').toLowerCase();
+            html += `
+              <div class="task-item">
+                <h4>${task.description || 'Untitled Task'}</h4>
+                <div class="meta">
+                  <span class="badge ${priority}">${task.priority || 'Medium'}</span>
+                  <span>⏱️ ${task.duration_mins || 60} min</span>
+                  <span>📅 ${task.deadline || 'No deadline'}</span>
+                  <span>📚 ${task.subject || 'General'}</span>
+                  ${task.predicted_label ? `<span>🏷️ ${task.predicted_label}</span>` : ''}
+                </div>
+                <button onclick="markComplete('${task.id}')" class="success">✅ Mark Complete</button>
+                <button onclick="markSkipped('${task.id}')" class="secondary">⏭️ Skip</button>
+              </div>
+            `;
+          });
+          tasksOutput.innerHTML = html;
+        } else {
+          tasksOutput.innerHTML = '<p style="padding: 20px; text-align: center; color: #666;">✨ No active tasks! All caught up!</p>';
+        }
+      } catch (error) {
+        tasksOutput.textContent = `Error loading tasks: ${error.message}`;
+      } finally {
+        setLoading(btnRefreshTasks, false);
+      }
+    };
+
+    btnRefreshCompleted.onclick = async () => {
+      setLoading(btnRefreshCompleted, true);
+      try {
+        const data = await apiCall('/get_completed_tasks');
+        if (data.tasks && data.tasks.length > 0) {
+          let html = '';
+          data.tasks.forEach(task => {
+            const priority = (task.priority || 'medium').toLowerCase();
+            const isCompleted = task.status === 'completed';
+            const statusIcon = isCompleted ? '✅' : '⏭️';
+            const statusColor = isCompleted ? '#28a745' : '#6c757d';
+            html += `
+              <div class="task-item" style="border-left-color: ${statusColor}">
+                <h4>${statusIcon} ${task.description || 'Untitled Task'}</h4>
+                <div class="meta">
+                  <span class="badge ${priority}">${task.priority || 'Medium'}</span>
+                  <span>⏱️ ${task.duration_mins || 60} min</span>
+                  <span>📅 ${task.deadline || 'No deadline'}</span>
+                  <span style="color: ${statusColor}; font-weight: 600;">${isCompleted ? 'Completed' : 'Skipped'}</span>
+                  ${task.completed_at ? `<span>⏰ ${new Date(task.completed_at).toLocaleDateString()}</span>` : ''}
+                </div>
+              </div>
+            `;
+          });
+          completedOutput.innerHTML = html;
+        } else {
+          completedOutput.innerHTML = '<p style="padding: 20px; text-align: center; color: #666;">No completed tasks yet. Complete some tasks to see them here!</p>';
+        }
+      } catch (error) {
+        completedOutput.textContent = `Error loading completed tasks: ${error.message}`;
+      } finally {
+        setLoading(btnRefreshCompleted, false);
+      }
+    };
+
+    btnRefreshReminders.onclick = async () => {
+      setLoading(btnRefreshReminders, true);
+      try {
+        const data = await apiCall('/pending_reminders');
+        if (data.pending_reminders && data.pending_reminders.length > 0) {
+          let html = '<h4>Upcoming Reminders:</h4>';
+          data.pending_reminders.forEach(r => {
+            const reminderTime = new Date(r.reminder_time);
+            html += `
+              <div class="task-item">
+                <h4>${r.description}</h4>
+                <div class="meta">
+                  <span>⏰ ${reminderTime.toLocaleString()}</span>
+                  <span class="badge ${r.priority.toLowerCase()}">${r.priority}</span>
+                </div>
+              </div>
+            `;
+          });
+          remindersOutput.innerHTML = html;
+        } else {
+          remindersOutput.textContent = 'No pending reminders.';
+        }
+      } catch (error) {
+        remindersOutput.textContent = `Error: ${error.message}`;
+      } finally {
+        setLoading(btnRefreshReminders, false);
+      }
+    };
+
+    async function loadUserStats() {
+      try {
+        const data = await apiCall('/user_stats');
+        displayStats(data);
+      } catch (error) {
+        console.error('Error loading stats:', error);
+      }
+    }
+
+    btnRefreshStats.onclick = loadUserStats;
+
+    function displayStats(data) {
+      const completionRate = (data.completion_rate * 100).toFixed(1);
+      
+      let html = `
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="value">${completionRate}%</div>
+            <div class="label">Completion Rate</div>
+          </div>
+          <div class="stat-card">
+            <div class="value">${data.completed_tasks}</div>
+            <div class="label">Tasks Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="value">${data.total_tasks}</div>
+            <div class="label">Total Tasks</div>
+          </div>
+          <div class="stat-card">
+            <div class="value">${data.rl_training_steps}</div>
+            <div class="label">RL Training Steps</div>
+          </div>
+        </div>
+
+        <h4 style="margin-top: 30px; margin-bottom: 15px;">🎯 Best Reminder Times (Learned by RL)</h4>
+      `;
+
+      if (data.best_reminder_times && data.best_reminder_times.length > 0) {
+        data.best_reminder_times.forEach(t => {
+          const successRate = (t.success_rate * 100).toFixed(1);
+          const timeLabel = t.reminder_mins_before < 60 
+            ? `${t.reminder_mins_before} minutes`
+            : `${(t.reminder_mins_before / 60).toFixed(1)} hours`;
+          
+          html += `
+            <div class="task-item">
+              <h4>⏰ ${timeLabel} before task</h4>
+              <div class="meta">
+                <span>Success Rate: ${successRate}%</span>
+                <span>Used ${t.total_uses} times</span>
+              </div>
+            </div>
+          `;
+        });
+      } else {
+        html += '<p>Complete more tasks to see learned patterns!</p>';
+      }
+
+      statsOutput.innerHTML = html;
+    }
+
+    // Mark task complete
+    window.markComplete = async (taskId) => {
+      if (!confirm('Mark this task as completed? This will train the RL agent!')) return;
+      
+      try {
+        await apiCall('/complete_task', {
+          method: 'POST',
+          body: JSON.stringify({ task_id: taskId, completed: true, delay_hours: 0 })
+        });
+        alert('✅ Task completed! RL agent learned from this. Task moved to "Completed" tab.');
+        btnRefreshTasks.click();
+        loadUserStats();
+      } catch (error) {
+        alert('Error: ' + error.message);
+      }
+    };
+
+    window.markSkipped = async (taskId) => {
+      if (!confirm('Skip this task? The RL agent will learn you skipped it.')) return;
+      
+      try {
+        await apiCall('/complete_task', {
+          method: 'POST',
+          body: JSON.stringify({ task_id: taskId, completed: false })
+        });
+        alert('⏭️ Task skipped. RL agent learned from this. Task moved to "Completed" tab.');
+        btnRefreshTasks.click();
+        loadUserStats();
+      } catch (error) {
+        alert('Error: ' + error.message);
+      }
+    };
+
+    // Tab Navigation
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.onclick = () => {
+        const tabName = tab.dataset.tab;
+        
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        
+        document.querySelectorAll('.tab-content').forEach(content => {
+          content.classList.remove('active');
+        });
+        document.querySelector(`.tab-content[data-tab="${tabName}"]`).classList.add('active');
+        
+        currentTab = tabName;
+        
+        if (tabName === 'tasks') btnRefreshTasks.click();
+        if (tabName === 'completed') btnRefreshCompleted.click();
+        if (tabName === 'reminders') btnRefreshReminders.click();
+        if (tabName === 'stats') loadUserStats();
+      };
+    });
+
+    // Initialize
+    checkAuth();
+  </script>
+</body>
+</html>
